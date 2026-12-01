@@ -28,8 +28,8 @@ previews or trigger touch page navigation. Video controls remain above the text.
 The authoring build generates `text_runs` automatically. To refresh only the text
 metadata from the unchanged PDFs here, use `python scripts/portfolio_text.py --dist portfolio`.
 
-These pages are intentionally absent from the homepage menu and sitemap.
-Every HTML route has `noindex,nofollow`. This is unlisted sharing, not authentication;
+These pages are intentionally absent from the sitemap. Since 2026-12-02 the
+homepage header links to `hardware-first/` as "Portfolio". Every HTML route has `noindex,nofollow`. This is unlisted sharing, not authentication;
 anyone with the address can open the page and assets, and this repository is public.
 
 The authoring source is maintained in the existing local CV portfolio workspace.

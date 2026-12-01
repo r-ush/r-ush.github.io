@@ -160,7 +160,12 @@
       "isPartOf": {"@type": "Periodical", "name": "Machines"},
       "url": "https://doi.org/10.3390/machines14111303",
       "sameAs": "https://doi.org/10.3390/machines14111303",
-      "description": "Dexterous robot-hand demonstrations built from RGB-D videos of a bare human hand and teleoperation logs of the same task, without object meshes or object poses. Selected as Cover Issue. Project page: https://sihoonleeu.github.io/human-to-robot/"
+      "description": "Dexterous robot-hand demonstrations built from RGB-D videos of a bare human hand and teleoperation logs of the same task, without object meshes or object poses. Selected as Cover Issue. Project page: https://sihoonleeu.github.io/human-to-robot/",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://r-ush.github.io/images/thumb/object_mesh_free.webp",
+        "caption": "Human-hand RGB-D video used to build an object-mesh-free robot-hand demonstration"
+      }
     },
     {
       "@context": "https://schema.org",
@@ -223,7 +228,12 @@
       "isPartOf": {"@type": "Periodical", "name": "Autonomous Robots"},
       "url": "https://arxiv.org/abs/2504.01861",
       "sameAs": "https://arxiv.org/abs/2504.01861",
-      "description": "Detects suction and finger grasp points from a single RGB-D image and adapts a combined suction-finger gripper to avoid collisions with bin walls and corners in cluttered bin picking. Accepted for publication in Autonomous Robots (2026)."
+      "description": "Detects suction and finger grasp points from a single RGB-D image and adapts a combined suction-finger gripper to avoid collisions with bin walls and corners in cluttered bin picking. Accepted for publication in Autonomous Robots (2026).",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://r-ush.github.io/images/thumb/corner_grasp_adapt.webp",
+        "caption": "Corner-Grasp active gripper adaptation avoiding a bin wall"
+      }
     },
     {
       "@context": "https://schema.org",
@@ -599,9 +609,27 @@
                 </td>
               </tr>
 
-              <tr id="object-mesh-free-demos" class="collapsible-item">
+              <tr id="object-mesh-free-demos" class="collapsible-item" onmouseout="omf_stop()" onmouseover="omf_start()">
                 <td style="padding:16px;width:20%;vertical-align:middle">
-                  <!-- Thumbnail and hover clip to be added later. -->
+                  <div class="one">
+                    <div class="two" id='omf_image'><video width=100% height=100% muted loop playsinline preload="none">
+                        <source src="images/clip/object_mesh_free.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                      </video></div>
+                    <img loading="lazy" src='images/thumb/object_mesh_free.webp'
+                      alt="Object-Mesh-Free dexterous robot demonstrations: a bare human hand reaches for an apple in an RGB-D video that is converted into a robot-hand demonstration, Machines 2026 Cover Issue, co-authored by Seunghwan Um (rush)"
+                      style="width: 100%; height: 100%; object-fit: cover;">
+                  </div>
+                  <script type="text/javascript">
+                    function omf_start() {
+                      document.getElementById('omf_image').style.opacity = "1";
+                    }
+
+                    function omf_stop() {
+                      document.getElementById('omf_image').style.opacity = "0";
+                    }
+                    omf_stop()
+                  </script>
                 </td>
 
                 <td style="padding:8px;width:80%;vertical-align:middle">
@@ -627,6 +655,8 @@
                   <a href="https://doi.org/10.3390/machines14111303" target="_blank">Paper</a>
                   /
                   <a href="https://sihoonleeu.github.io/human-to-robot/" target="_blank">Project page</a>
+                  /
+                  <a href="images/machines_cover_2026_11.jpg" target="_blank">Cover</a>
                   <p></p>
                   <p>
                     Builds dexterous robot-hand demonstrations by combining RGB-D videos of a bare human hand with
@@ -720,9 +750,24 @@
                 </td>
               </tr>
 
-              <tr id="corner-grasp" class="collapsible-item">
+              <tr id="corner-grasp" class="collapsible-item" onmouseout="cgrasp_stop()" onmouseover="cgrasp_start()">
                 <td style="padding:16px;width:20%;vertical-align:middle">
-                  <!-- Thumbnail and hover clip to be added later. -->
+                  <div class="one">
+                    <div class="two" id='cgrasp_image'><img loading="lazy" src='images/thumb/corner_grasp_adapt.webp'
+                        alt="Corner-Grasp active gripper adaptation: the combined suction-finger gripper reconfigures to avoid the bin wall, Autonomous Robots 2026, co-authored by Seunghwan Um (rush)"></div>
+                    <img loading="lazy" src='images/thumb/corner_grasp.webp'
+                      alt="Corner-Grasp: a combined suction-finger gripper about to collide with the bin wall before adaptation, Autonomous Robots 2026, co-authored by Seunghwan Um (rush)">
+                  </div>
+                  <script type="text/javascript">
+                    function cgrasp_start() {
+                      document.getElementById('cgrasp_image').style.opacity = "1";
+                    }
+
+                    function cgrasp_stop() {
+                      document.getElementById('cgrasp_image').style.opacity = "0";
+                    }
+                    cgrasp_stop()
+                  </script>
                 </td>
 
                 <td style="padding:8px;width:80%;vertical-align:middle">

@@ -186,11 +186,12 @@ stays outside Git; only country-click totals and daily click/impression totals
 are published. Query strings, search terms and per-page export rows are omitted.
 
 `assets/data/search-latest.json` is the latest report for its stated date range.
-The 2026-11-05 export covers 2026-08-04 through 2026-11-03: 57 clicks and 717
-impressions. Its overlapping historical daily clicks match the previous export;
-Oct 5-6 add zero clicks, and 20 clicks from Oct 7 onward are excluded from the
-combined visitor total because that period uses page-view counters. The cumulative
-pre-counter baseline remains 134 search clicks from 2025-06-05 through 2026-10-06.
+The 2026-12-03 export covers 2025-08-02 through 2026-12-01 and records 177
+clicks across 17 countries and regions, with 2,585 impressions. Of those clicks,
+130 fall within the historical visitor baseline and match its daily counts.
+The other 47 fall on or after 2026-10-07, when page-view counters took over.
+The visitor baseline includes four earlier clicks before the export window,
+for a total of 134 search clicks from 2025-06-05 through 2026-10-06.
 
 Reimporting a file does not add it again. Revised overlapping click counts fail
 for reconciliation rather than silently changing the country distribution. Only

@@ -198,10 +198,11 @@
     "2026-10-06": 0
   },
   "timezone": "America/Los_Angeles",
-  "lastUpdatedOn": "2026-11-05",
+  "lastUpdatedOn": "2026-12-03",
   "sourceFiles": [
     "https___r-ush.github.io_-Performance-on-Search-2026-10-07.xlsx",
-    "https___r-ush.github.io_-Performance-on-Search-2026-11-05.zip"
+    "https___r-ush.github.io_-Performance-on-Search-2026-11-05.zip",
+    "https___r-ush.github.io_-Performance-on-Search-2026-12-03.zip"
   ],
   "latestReport": "search-latest.json"
 }

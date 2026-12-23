@@ -1,7 +1,7 @@
 {
   "width": 841.8897705078125,
   "height": 595.2755737304688,
-  "pdf_sha256": "92f8bf11e7f3a39a95bab0794fdfad9c95d06281c7000cf7ab4abe0466c46ff0",
+  "pdf_sha256": "d74bd1f85efc332e561aabb17343dec3c576bb654363073eb6af420258314631",
   "language": "ko",
   "pdf_file": "portfolio.pdf",
   "download_name": "엄승환_로봇포트폴리오_하드웨어중심.pdf",
@@ -2582,7 +2582,7 @@
       "id": "rec-gripper",
       "title": "ReC-Gripper",
       "svg": "slides/page-03.svg",
-      "text": "01  /  RECONFIGURABLE GRIPPER\nReC-Gripper\n흡착·손가락 파지를 결합한 재구성 그리퍼 설계 및 선반 피킹·적재 실험\nReC-Gripper의 선반 적재\nRGMC · 02:53-03:53 + 25:00-26:00 (원본 x2)\n기구 설계, 파지·적재 실험, 결과 분석 및 논문 작성(제1저자)\nIEEE Robotics and Automation Letters 게재 · ICRA 2024 발표\n1.\n흡착부와 손가락을 결합한 재구성 메커니즘 설계\n2.\n작업별 그리퍼 구성 전환 및 선반 접근·파지 동작 구현\n3.\n실물 그리퍼를 이용한 선반 피킹·적재 실험\n[2] Um, S., et al. \"ReC-Gripper: A Reconfigurable Combined Suction and Fingered Gripper for Various Logistics Picking and Stowing Tasks\" IEEE Robotics and Automation Letters (2024).\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n03 / 11\n",
+      "text": "01  /  RECONFIGURABLE GRIPPER\n논문 원문\nReC-Gripper\n흡착·손가락 파지를 결합한 재구성 그리퍼 설계 및 선반 피킹·적재 실험\nReC-Gripper의 선반 적재\nRGMC · 02:53-03:53 + 25:00-26:00 (원본 x2)\n기구 설계, 파지·적재 실험, 결과 분석 및 논문 작성(제1저자)\nIEEE Robotics and Automation Letters 게재 · ICRA 2024 발표\n1.\n흡착부와 손가락을 결합한 재구성 메커니즘 설계\n2.\n작업별 그리퍼 구성 전환 및 선반 접근·파지 동작 구현\n3.\n실물 그리퍼를 이용한 선반 피킹·적재 실험\n[2] Um, S., et al. \"ReC-Gripper: A Reconfigurable Combined Suction and Fingered Gripper for Various Logistics Picking and Stowing Tasks\" IEEE Robotics and Automation Letters (2024).\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n03 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -2632,6 +2632,28 @@
         },
         {
           "line": 1,
+          "text": "논문 원문",
+          "x": [
+            735.8468,
+            747.3468,
+            758.8468,
+            762.8948,
+            774.3948
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            735.8468,
+            28.1772,
+            50.048,
+            11.5
+          ],
+          "end": 785.8948
+        },
+        {
+          "line": 2,
           "text": "ReC-Gripper",
           "x": [
             28.0,
@@ -2659,7 +2681,7 @@
           "end": 194.5255
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "흡착·손가락 파지를 결합한 재구성 그리퍼 설계 및 선반 피킹·적재 실험",
           "x": [
             28.0,
@@ -2715,7 +2737,7 @@
           "end": 397.7903
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "ReC-Gripper의 선반 적재",
           "x": [
             28.0,
@@ -2750,7 +2772,7 @@
           "end": 131.8404
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "RGMC · 02:53-03:53 + 25:00-26:00 (원본 x2)",
           "x": [
             433.0,
@@ -2807,7 +2829,7 @@
           "end": 617.3129
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "기구 설계, 파지·적재 실험, 결과 분석 및 논문 작성(제1저자)",
           "x": [
             28.0,
@@ -2860,7 +2882,7 @@
           "end": 331.6275
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "IEEE Robotics and Automation Letters",
           "x": [
             28.0,
@@ -2903,7 +2925,7 @@
           "y": 493.5,
           "size": 11.5,
           "bold": true,
-          "link": 5,
+          "link": 6,
           "rect": [
             28.0,
             484.3022,
@@ -2913,7 +2935,7 @@
           "end": 236.6445
         },
         {
-          "line": 6,
+          "line": 7,
           "text": " 게재 · ICRA 2024 발표",
           "x": [
             236.6445,
@@ -2948,7 +2970,7 @@
           "end": 359.1081
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "1.",
           "x": [
             433.0,
@@ -2967,7 +2989,7 @@
           "end": 441.3358
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "흡착부와 손가락을 결합한 재구성 메커니즘 설계",
           "x": [
             453.0,
@@ -3009,7 +3031,7 @@
           "end": 681.48
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "2.",
           "x": [
             433.0,
@@ -3028,7 +3050,7 @@
           "end": 441.3358
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "작업별 그리퍼 구성 전환 및 선반 접근·파지 동작 구현",
           "x": [
             453.0,
@@ -3075,7 +3097,7 @@
           "end": 705.3675
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "3.",
           "x": [
             433.0,
@@ -3094,7 +3116,7 @@
           "end": 441.3358
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "실물 그리퍼를 이용한 선반 피킹·적재 실험",
           "x": [
             453.0,
@@ -3134,7 +3156,7 @@
           "end": 652.2795
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "[2] Um, S., et al. \"",
           "x": [
             28.0,
@@ -3171,7 +3193,7 @@
           "end": 87.73
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "ReC-Gripper: A Reconfigurable Combined Suction and Fingered Gripper for Various Logistics Picking and Stowing Tasks",
           "x": [
             87.73,
@@ -3293,7 +3315,7 @@
           "y": 560.0,
           "size": 7.5,
           "bold": false,
-          "link": 2,
+          "link": 3,
           "rect": [
             87.73,
             554.0015,
@@ -3303,7 +3325,7 @@
           "end": 498.3552
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "\" IEEE Robotics and Automation Letters (2024).",
           "x": [
             498.3552,
@@ -3366,7 +3388,7 @@
           "end": 658.4204
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "영상·상세",
           "x": [
             709.0,
@@ -3378,7 +3400,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 3,
+          "link": 4,
           "rect": [
             709.0,
             538.4417,
@@ -3388,7 +3410,7 @@
           "end": 746.5056
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -3430,7 +3452,7 @@
           "end": 146.632
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -3454,7 +3476,7 @@
           "end": 740.0899
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "03 / 11",
           "x": [
             771.8898,
@@ -3479,6 +3501,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            721.8468017578125,
+            20.0,
+            92.04296875,
+            27.0
+          ],
+          "href": "https://doi.org/10.1109/LRA.2023.3330051",
+          "label": "논문 원문",
+          "direct": true
+        },
         {
           "rect": [
             28.0,
@@ -3649,7 +3682,7 @@
       "id": "palm-gripper",
       "title": "PALM-Gripper",
       "svg": "slides/page-04.svg",
-      "text": "02  /  PARALLEL ADAPTABLE MECHANISM\nPALM-Gripper\n물체 형상과 선반 접근 공간에 대응하는 병렬·적응형 통합 그리퍼 설계\n물체에 적응하는 손가락 기구\nPALM-Gripper 자율 피킹 · 물체 인식·파지 계획·바구니 적재\n메커니즘 설계, 실물 파지 실험·분석 및 논문 작성(제1저자)\nIEEE/ASME T-MECH 게재 · 2025 삼성휴먼테크논문대상 동상\n1.\n선반 피킹용 병렬·적응형 메커니즘 통합 설계\n2.\n물체 접촉에 따른 기구 적응 동작 실험\n3.\n실제 선반 환경에서 접근·파지 동작 평가\n[1] Um, S., et al. \"PALM-Gripper: Integrated Gripper With Parallel Adaptable Mechanism for Shelf Picking in Logistics\" IEEE/ASME Transactions on Mechatronics (2026).\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n04 / 11\n",
+      "text": "02  /  PARALLEL ADAPTABLE MECHANISM\n논문 원문\nPALM-Gripper\n물체 형상과 선반 접근 공간에 대응하는 병렬·적응형 통합 그리퍼 설계\n물체에 적응하는 손가락 기구\nPALM-Gripper 자율 피킹 · 물체 인식·파지 계획·바구니 적재\n메커니즘 설계, 실물 파지 실험·분석 및 논문 작성(제1저자)\nIEEE/ASME T-MECH 게재 · 2025 삼성휴먼테크논문대상 동상\n1.\n선반 피킹용 병렬·적응형 메커니즘 통합 설계\n2.\n물체 접촉에 따른 기구 적응 동작 실험\n3.\n실제 선반 환경에서 접근·파지 동작 평가\n[1] Um, S., et al. \"PALM-Gripper: Integrated Gripper With Parallel Adaptable Mechanism for Shelf Picking in Logistics\" IEEE/ASME Transactions on Mechatronics (2026).\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n04 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -3705,6 +3738,28 @@
         },
         {
           "line": 1,
+          "text": "논문 원문",
+          "x": [
+            735.8468,
+            747.3468,
+            758.8468,
+            762.8948,
+            774.3948
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            735.8468,
+            28.1772,
+            50.048,
+            11.5
+          ],
+          "end": 785.8948
+        },
+        {
+          "line": 2,
           "text": "PALM-Gripper",
           "x": [
             28.0,
@@ -3733,7 +3788,7 @@
           "end": 221.6575
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "물체 형상과 선반 접근 공간에 대응하는 병렬·적응형 통합 그리퍼 설계",
           "x": [
             28.0,
@@ -3788,7 +3843,7 @@
           "end": 395.228
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "물체에 적응하는 손가락 기구",
           "x": [
             28.0,
@@ -3820,7 +3875,7 @@
           "end": 148.1152
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "PALM-Gripper 자율 피킹 · 물체 인식·파지 계획·바구니 적재",
           "x": [
             433.0,
@@ -3876,7 +3931,7 @@
           "end": 677.26
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "메커니즘 설계, 실물 파지 실험·분석 및 논문 작성(제1저자)",
           "x": [
             28.0,
@@ -3927,7 +3982,7 @@
           "end": 325.1181
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "IEEE/ASME T-MECH",
           "x": [
             28.0,
@@ -3950,7 +4005,7 @@
           "y": 493.5,
           "size": 11.5,
           "bold": true,
-          "link": 5,
+          "link": 6,
           "rect": [
             28.0,
             484.3022,
@@ -3960,7 +4015,7 @@
           "end": 136.1
         },
         {
-          "line": 6,
+          "line": 7,
           "text": " 게재 · 2025 ",
           "x": [
             136.1,
@@ -3988,7 +4043,7 @@
           "end": 204.985
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "삼성휴먼테크논문대상 동상",
           "x": [
             204.985,
@@ -4008,7 +4063,7 @@
           "y": 493.5,
           "size": 11.5,
           "bold": true,
-          "link": 6,
+          "link": 7,
           "rect": [
             204.985,
             484.3022,
@@ -4018,7 +4073,7 @@
           "end": 347.033
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "1.",
           "x": [
             433.0,
@@ -4037,7 +4092,7 @@
           "end": 441.3358
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "선반 피킹용 병렬·적응형 메커니즘 통합 설계",
           "x": [
             453.0,
@@ -4078,7 +4133,7 @@
           "end": 662.7795
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "2.",
           "x": [
             433.0,
@@ -4097,7 +4152,7 @@
           "end": 441.3358
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "물체 접촉에 따른 기구 적응 동작 실험",
           "x": [
             453.0,
@@ -4135,7 +4190,7 @@
           "end": 632.676
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "3.",
           "x": [
             433.0,
@@ -4154,7 +4209,7 @@
           "end": 441.3358
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "실제 선반 환경에서 접근·파지 동작 평가",
           "x": [
             453.0,
@@ -4193,7 +4248,7 @@
           "end": 641.7795
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "[1] Um, S., et al. \"",
           "x": [
             28.0,
@@ -4230,7 +4285,7 @@
           "end": 87.73
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "PALM-Gripper: Integrated Gripper With Parallel Adaptable Mechanism for Shelf Picking in Logistics",
           "x": [
             87.73,
@@ -4334,7 +4389,7 @@
           "y": 560.0,
           "size": 7.5,
           "bold": false,
-          "link": 2,
+          "link": 3,
           "rect": [
             87.73,
             554.0015,
@@ -4344,7 +4399,7 @@
           "end": 426.2875
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "\" IEEE/ASME Transactions on Mechatronics (2026).",
           "x": [
             426.2875,
@@ -4409,7 +4464,7 @@
           "end": 597.9026
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "영상·상세",
           "x": [
             709.0,
@@ -4421,7 +4476,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 3,
+          "link": 4,
           "rect": [
             709.0,
             538.4417,
@@ -4431,7 +4486,7 @@
           "end": 746.5056
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -4473,7 +4528,7 @@
           "end": 146.632
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -4497,7 +4552,7 @@
           "end": 740.0899
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "04 / 11",
           "x": [
             771.8898,
@@ -4522,6 +4577,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            721.8468017578125,
+            20.0,
+            92.04296875,
+            27.0
+          ],
+          "href": "https://doi.org/10.1109/TMECH.2025.3649851",
+          "label": "논문 원문",
+          "direct": true
+        },
         {
           "rect": [
             28.0,
@@ -4706,7 +4772,7 @@
       "id": "clutter-bin-picking",
       "title": "Collision-Aware Bin-Picking",
       "svg": "slides/page-05.svg",
-      "text": "03  /  ROBOT DESIGN / BIN-PICKING\nCollision-Aware Bin-Picking\n밀집 적재 환경의 주변 간섭을 고려한 로봇 설계·제어 및 파지 전략 연구\n주변 간섭을 고려한 설계와 파지\n설계·제어 실험 및 결과 분석 참여, 워크숍\n확장초록(제1저자)·후속 저널 논문(공동 제1저자) 작성\n1.\n밀집 적재 환경의 접근·파지 간섭 분석\n2.\n실물 피킹 실험을 통한 그리퍼·로봇 설계와 제어\n전략 검토\n3.\n대회 실험 결과를 IROS 확장초록과 후속 저널\n논문으로 정리\nICRA 2024 RGMC Picking in Clutter 2위(팀) · IROS 2024 Workshop Best Extended\nAbstract · IEEE RA-P 2026 게재\nBin-Picking · Collision Awareness · Grasp Planning\n[3] Um, S., et al. \"Overcoming Heavy Clutter: Utilizing the Hybrid Grasping Network and Gripper\" IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Workshop on\nBenchmarking via Competitions in Robotic Grasping and Manipulation (2024).\n[4] Um, S., et al. \"Toward Reliable Bin-Picking: Collision-Aware Robotic Design and Control Strategy for Heavily Cluttered Environment\" IEEE Robotics and Automation Practice (2026).\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n05 / 11\n",
+      "text": "03  /  ROBOT DESIGN / BIN-PICKING\n논문 원문\nCollision-Aware Bin-Picking\n밀집 적재 환경의 주변 간섭을 고려한 로봇 설계·제어 및 파지 전략 연구\n주변 간섭을 고려한 설계와 파지\n설계·제어 실험 및 결과 분석 참여, 워크숍\n확장초록(제1저자)·후속 저널 논문(공동 제1저자) 작성\n1.\n밀집 적재 환경의 접근·파지 간섭 분석\n2.\n실물 피킹 실험을 통한 그리퍼·로봇 설계와 제어\n전략 검토\n3.\n대회 실험 결과를 IROS 확장초록과 후속 저널\n논문으로 정리\nICRA 2024 RGMC Picking in Clutter 2위(팀) · IROS 2024 Workshop Best Extended\nAbstract · IEEE RA-P 2026 게재\nBin-Picking · Collision Awareness · Grasp Planning\n[3] Um, S., et al. \"Overcoming Heavy Clutter: Utilizing the Hybrid Grasping Network and Gripper\" IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Workshop on\nBenchmarking via Competitions in Robotic Grasping and Manipulation (2024).\n[4] Um, S., et al. \"Toward Reliable Bin-Picking: Collision-Aware Robotic Design and Control Strategy for Heavily Cluttered Environment\" IEEE Robotics and Automation Practice (2026).\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n05 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -4760,6 +4826,28 @@
         },
         {
           "line": 1,
+          "text": "논문 원문",
+          "x": [
+            735.8468,
+            747.3468,
+            758.8468,
+            762.8948,
+            774.3948
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            735.8468,
+            28.1772,
+            50.048,
+            11.5
+          ],
+          "end": 785.8948
+        },
+        {
+          "line": 2,
           "text": "Collision-Aware Bin-Picking",
           "x": [
             28.0,
@@ -4803,7 +4891,7 @@
           "end": 403.3165
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "밀집 적재 환경의 주변 간섭을 고려한 로봇 설계·제어 및 파지 전략 연구",
           "x": [
             28.0,
@@ -4860,7 +4948,7 @@
           "end": 403.4648
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "주변 간섭을 고려한 설계와 파지",
           "x": [
             542.0,
@@ -4894,7 +4982,7 @@
           "end": 714.896
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "설계·제어 실험 및 결과 분석 참여, 워크숍",
           "x": [
             542.0,
@@ -4935,7 +5023,7 @@
           "end": 749.7599
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "확장초록(제1저자)·후속 저널 논문(공동 제1저자) 작성",
           "x": [
             542.0,
@@ -4983,7 +5071,7 @@
           "end": 810.2288
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "1.",
           "x": [
             542.0,
@@ -5002,7 +5090,7 @@
           "end": 550.3358
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "밀집 적재 환경의 접근·파지 간섭 분석",
           "x": [
             562.0,
@@ -5040,7 +5128,7 @@
           "end": 743.6753
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "2.",
           "x": [
             542.0,
@@ -5059,7 +5147,7 @@
           "end": 550.3358
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "실물 피킹 실험을 통한 그리퍼·로봇 설계와 제어",
           "x": [
             562.0,
@@ -5102,7 +5190,7 @@
           "end": 790.2417
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "전략 검토",
           "x": [
             562.0,
@@ -5124,7 +5212,7 @@
           "end": 608.5664
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "3.",
           "x": [
             542.0,
@@ -5143,7 +5231,7 @@
           "end": 550.3358
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "대회 실험 결과를 ",
           "x": [
             562.0,
@@ -5170,7 +5258,7 @@
           "end": 648.1992
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "IROS 확장초록",
           "x": [
             648.1992,
@@ -5186,7 +5274,7 @@
           "y": 293.2,
           "size": 10.7,
           "bold": false,
-          "link": 6,
+          "link": 7,
           "rect": [
             648.1992,
             284.6421,
@@ -5196,7 +5284,7 @@
           "end": 718.2628
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "과 후속 저널",
           "x": [
             718.2628,
@@ -5220,7 +5308,7 @@
           "end": 779.2956
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "논문으로 정리",
           "x": [
             562.0,
@@ -5244,7 +5332,7 @@
           "end": 629.9664
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "ICRA 2024 RGMC",
           "x": [
             28.0,
@@ -5265,7 +5353,7 @@
           "y": 472.0,
           "size": 12.0,
           "bold": true,
-          "link": 8,
+          "link": 9,
           "rect": [
             28.0,
             462.4023,
@@ -5275,7 +5363,7 @@
           "end": 127.72
         },
         {
-          "line": 14,
+          "line": 15,
           "text": " Picking in Clutter 2위",
           "x": [
             127.72,
@@ -5304,7 +5392,7 @@
           "y": 472.0,
           "size": 12.0,
           "bold": true,
-          "link": 7,
+          "link": 8,
           "rect": [
             127.72,
             462.4023,
@@ -5314,7 +5402,7 @@
           "end": 254.224
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "(팀) · ",
           "x": [
             254.224,
@@ -5337,7 +5425,7 @@
           "end": 286.408
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "IROS 2024 Workshop Best Extended",
           "x": [
             286.408,
@@ -5376,7 +5464,7 @@
           "y": 472.0,
           "size": 12.0,
           "bold": true,
-          "link": 9,
+          "link": 10,
           "rect": [
             286.408,
             462.4023,
@@ -5386,7 +5474,7 @@
           "end": 495.004
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "Abstract",
           "x": [
             28.0,
@@ -5401,7 +5489,7 @@
           "y": 490.5,
           "size": 12.0,
           "bold": true,
-          "link": 10,
+          "link": 11,
           "rect": [
             28.0,
             480.9023,
@@ -5411,7 +5499,7 @@
           "end": 75.808
         },
         {
-          "line": 15,
+          "line": 16,
           "text": " · ",
           "x": [
             75.808,
@@ -5431,7 +5519,7 @@
           "end": 87.4
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "IEEE RA-P 2026",
           "x": [
             87.4,
@@ -5452,7 +5540,7 @@
           "y": 490.5,
           "size": 12.0,
           "bold": true,
-          "link": 5,
+          "link": 6,
           "rect": [
             87.4,
             480.9023,
@@ -5462,7 +5550,7 @@
           "end": 175.456
         },
         {
-          "line": 15,
+          "line": 16,
           "text": " 게재",
           "x": [
             175.456,
@@ -5482,7 +5570,7 @@
           "end": 203.68
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "Bin-Picking · Collision Awareness · Grasp Planning",
           "x": [
             542.0,
@@ -5549,7 +5637,7 @@
           "end": 751.0976
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "[3] Um, S., et al. \"",
           "x": [
             28.0,
@@ -5586,7 +5674,7 @@
           "end": 87.73
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "Overcoming Heavy Clutter: Utilizing the Hybrid Grasping Network and Gripper",
           "x": [
             87.73,
@@ -5668,7 +5756,7 @@
           "y": 539.0,
           "size": 7.5,
           "bold": false,
-          "link": 1,
+          "link": 2,
           "rect": [
             87.73,
             533.0015,
@@ -5678,7 +5766,7 @@
           "end": 356.4926
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "\" IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Workshop on",
           "x": [
             356.4926,
@@ -5784,7 +5872,7 @@
           "end": 670.9529
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "Benchmarking via Competitions in Robotic Grasping and Manipulation (2024).",
           "x": [
             42.0,
@@ -5875,7 +5963,7 @@
           "end": 308.8875
         },
         {
-          "line": 19,
+          "line": 20,
           "text": "[4] Um, S., et al. \"",
           "x": [
             28.0,
@@ -5912,7 +6000,7 @@
           "end": 87.73
         },
         {
-          "line": 19,
+          "line": 20,
           "text": "Toward Reliable Bin-Picking: Collision-Aware Robotic Design and Control Strategy for Heavily Cluttered Environment",
           "x": [
             87.73,
@@ -6033,7 +6121,7 @@
           "y": 560.0,
           "size": 7.5,
           "bold": false,
-          "link": 2,
+          "link": 3,
           "rect": [
             87.73,
             554.0015,
@@ -6043,7 +6131,7 @@
           "end": 486.5576
         },
         {
-          "line": 19,
+          "line": 20,
           "text": "\" IEEE Robotics and Automation Practice (2026).",
           "x": [
             486.5576,
@@ -6107,7 +6195,7 @@
           "end": 650.2977
         },
         {
-          "line": 20,
+          "line": 21,
           "text": "영상·상세",
           "x": [
             709.0,
@@ -6119,7 +6207,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 3,
+          "link": 4,
           "rect": [
             709.0,
             538.4417,
@@ -6129,7 +6217,7 @@
           "end": 746.5056
         },
         {
-          "line": 21,
+          "line": 22,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -6171,7 +6259,7 @@
           "end": 146.632
         },
         {
-          "line": 22,
+          "line": 23,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -6195,7 +6283,7 @@
           "end": 740.0899
         },
         {
-          "line": 23,
+          "line": 24,
           "text": "05 / 11",
           "x": [
             771.8898,
@@ -6220,6 +6308,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            721.8468017578125,
+            20.0,
+            92.04296875,
+            27.0
+          ],
+          "href": "https://doi.org/10.1109/RAP.2026.3655333",
+          "label": "논문 원문",
+          "direct": true
+        },
         {
           "rect": [
             28.0,
@@ -6474,7 +6573,7 @@
       "id": "teleoperation-control",
       "title": "Bilateral Teleoperation",
       "svg": "slides/page-06.svg",
-      "text": "04  /  COMPLIANT CONTROL / TELEOPERATION\nBilateral Teleoperation\n리더암 힘 피드백과 로봇 팔 순응 제어 기반 양팔·로봇 손 원격조작 구현\n원격 접촉 정보를 리더암에 전달\n리더암 중력보상·전류/토크 제어·힘 반사 구현, M0609\n외란 관측 및 중력·도구·마찰 보상 적용\n1.\nJacobian 전치로 원격 wrench를 관절 토크로 변환해\n리더암에 반영\n2.\n운동량 기반 로봇 팔 외란 관측·보상 구현\n3.\n팔·손 원격조작 통합 및 접촉 작업 시연 수집에 적용\n양팔·로봇 손 원격조작 및 힘 피드백 시연 · KRoC 2026 RED Show 1위(관련 팀 프로젝트)\nTorque Control · Force Reflection · Disturbance Observer\n양팔·로봇 손 통합 원격조작 | KRoC RED Show: 관련 팀 프로젝트 수상\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n06 / 11\n",
+      "text": "04  /  COMPLIANT CONTROL / TELEOPERATION\n연구 페이지\nBilateral Teleoperation\n리더암 힘 피드백과 로봇 팔 순응 제어 기반 양팔·로봇 손 원격조작 구현\n원격 접촉 정보를 리더암에 전달\n리더암 중력보상·전류/토크 제어·힘 반사 구현, M0609\n외란 관측 및 중력·도구·마찰 보상 적용\n1.\nJacobian 전치로 원격 wrench를 관절 토크로 변환해\n리더암에 반영\n2.\n운동량 기반 로봇 팔 외란 관측·보상 구현\n3.\n팔·손 원격조작 통합 및 접촉 작업 시연 수집에 적용\n양팔·로봇 손 원격조작 및 힘 피드백 시연 · KRoC 2026 RED Show 1위(관련 팀 프로젝트)\nTorque Control · Force Reflection · Disturbance Observer\n양팔·로봇 손 통합 원격조작 | KRoC RED Show: 관련 팀 프로젝트 수상\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n06 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -6535,6 +6634,29 @@
         },
         {
           "line": 1,
+          "text": "연구 페이지",
+          "x": [
+            724.3468,
+            735.8468,
+            747.3468,
+            751.3948,
+            762.8948,
+            774.3948
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            724.3468,
+            28.1772,
+            61.548,
+            11.5
+          ],
+          "end": 785.8948
+        },
+        {
+          "line": 2,
           "text": "Bilateral Teleoperation",
           "x": [
             28.0,
@@ -6574,7 +6696,7 @@
           "end": 335.8285
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "리더암 힘 피드백과 로봇 팔 순응 제어 기반 양팔·로봇 손 원격조작 구현",
           "x": [
             28.0,
@@ -6631,7 +6753,7 @@
           "end": 403.4648
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "원격 접촉 정보를 리더암에 전달",
           "x": [
             542.0,
@@ -6665,7 +6787,7 @@
           "end": 714.896
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "리더암 중력보상·전류/토크 제어·힘 반사 구현, M0609",
           "x": [
             542.0,
@@ -6714,7 +6836,7 @@
           "end": 810.0608
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "외란 관측 및 중력·도구·마찰 보상 적용",
           "x": [
             542.0,
@@ -6753,7 +6875,7 @@
           "end": 734.6176
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "1.",
           "x": [
             542.0,
@@ -6772,7 +6894,7 @@
           "end": 550.3358
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "Jacobian 전치로 원격 wrench를 관절 토크로 변환해",
           "x": [
             562.0,
@@ -6823,7 +6945,7 @@
           "end": 810.9248
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "리더암에 반영",
           "x": [
             562.0,
@@ -6847,7 +6969,7 @@
           "end": 629.9664
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "2.",
           "x": [
             542.0,
@@ -6866,7 +6988,7 @@
           "end": 550.3358
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "운동량 기반 로봇 팔 외란 관측·보상 구현",
           "x": [
             562.0,
@@ -6906,7 +7028,7 @@
           "end": 758.1417
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "3.",
           "x": [
             542.0,
@@ -6925,7 +7047,7 @@
           "end": 550.3358
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "팔·손 원격조작 통합 및 접촉 작업 시연 수집에 적용",
           "x": [
             562.0,
@@ -6971,7 +7093,7 @@
           "end": 808.4745
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "양팔·로봇 손 원격조작 및 힘 피드백 시연 · ",
           "x": [
             28.0,
@@ -7014,7 +7136,7 @@
           "end": 260.08
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "KRoC 2026 RED Show 1위",
           "x": [
             260.08,
@@ -7042,7 +7164,7 @@
           "y": 472.0,
           "size": 12.0,
           "bold": true,
-          "link": 3,
+          "link": 4,
           "rect": [
             260.08,
             462.4023,
@@ -7052,7 +7174,7 @@
           "end": 408.7959
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "(관련 팀 프로젝트)",
           "x": [
             408.7959,
@@ -7080,7 +7202,7 @@
           "end": 509.8359
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "Torque Control · Force Reflection · Disturbance Observer",
           "x": [
             542.0,
@@ -7153,7 +7275,7 @@
           "end": 779.866
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "양팔·로봇 손 통합 원격조작 | KRoC RED Show: 관련 팀 프로젝트 수상",
           "x": [
             28.0,
@@ -7215,7 +7337,7 @@
           "end": 309.556
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "영상·상세",
           "x": [
             709.0,
@@ -7227,7 +7349,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 1,
+          "link": 2,
           "rect": [
             709.0,
             538.4417,
@@ -7237,7 +7359,7 @@
           "end": 746.5056
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -7279,7 +7401,7 @@
           "end": 146.632
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -7303,7 +7425,7 @@
           "end": 740.0899
         },
         {
-          "line": 19,
+          "line": 20,
           "text": "06 / 11",
           "x": [
             771.8898,
@@ -7328,6 +7450,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            710.3468017578125,
+            20.0,
+            103.54296875,
+            27.0
+          ],
+          "href": "https://r-ush.github.io/bilateral_leader_arm/",
+          "label": "연구 페이지",
+          "direct": true
+        },
         {
           "rect": [
             28.0,
@@ -7431,7 +7564,7 @@
       "id": "scooping-imitation",
       "title": "Grasping with IL",
       "svg": "slides/page-07.svg",
-      "text": "05  /  FORCE SENSING / IMITATION LEARNING\nGrasping with IL\n손끝·손목 힘 기반 순응 제어와 Diffusion Policy를 결합한 scooping·파지\n힘 정보를 이용한 접촉 제어와 학습\n손끝 wrench 좌표 변환, 손목 힘 피드백 결합, 순응\n제어, 시연 수집·정책 학습·실로봇 실행\n1.\n손끝 힘·토크를 손목 좌표계로 변환\n2.\n변환한 손끝 신호와 손목 F/T 피드백을 결합해 순응\n제어에 적용\n3.\n시연 데이터로 Diffusion Policy 학습 및 다양한 크기\n물체의 scooping 시연\n지지면 접촉을 이용한 scooping·리프트 시연 및 순응 제어 적용 전후 동작 비교\nForce / Torque · ROS TF · Diffusion Policy\n손끝·손목 힘 기반 순응 제어 | 정책 실행 및 제어 적용 전후 비교 영상 제공\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n07 / 11\n",
+      "text": "05  /  FORCE SENSING / IMITATION LEARNING\n연구 페이지\nGrasping with IL\n손끝·손목 힘 기반 순응 제어와 Diffusion Policy를 결합한 scooping·파지\n힘 정보를 이용한 접촉 제어와 학습\n손끝 wrench 좌표 변환, 손목 힘 피드백 결합, 순응\n제어, 시연 수집·정책 학습·실로봇 실행\n1.\n손끝 힘·토크를 손목 좌표계로 변환\n2.\n변환한 손끝 신호와 손목 F/T 피드백을 결합해 순응\n제어에 적용\n3.\n시연 데이터로 Diffusion Policy 학습 및 다양한 크기\n물체의 scooping 시연\n지지면 접촉을 이용한 scooping·리프트 시연 및 순응 제어 적용 전후 동작 비교\nForce / Torque · ROS TF · Diffusion Policy\n손끝·손목 힘 기반 순응 제어 | 정책 실행 및 제어 적용 전후 비교 영상 제공\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n07 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -7493,6 +7626,29 @@
         },
         {
           "line": 1,
+          "text": "연구 페이지",
+          "x": [
+            724.3468,
+            735.8468,
+            747.3468,
+            751.3948,
+            762.8948,
+            774.3948
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            724.3468,
+            28.1772,
+            61.548,
+            11.5
+          ],
+          "end": 785.8948
+        },
+        {
+          "line": 2,
           "text": "Grasping with IL",
           "x": [
             28.0,
@@ -7525,7 +7681,7 @@
           "end": 251.4685
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "손끝·손목 힘 기반 순응 제어와 Diffusion Policy를 결합한 scooping·파지",
           "x": [
             28.0,
@@ -7593,7 +7749,7 @@
           "end": 402.8915
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "힘 정보를 이용한 접촉 제어와 학습",
           "x": [
             542.0,
@@ -7629,7 +7785,7 @@
           "end": 731.12
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "손끝 wrench 좌표 변환, 손목 힘 피드백 결합, 순응",
           "x": [
             542.0,
@@ -7678,7 +7834,7 @@
           "end": 794.1008
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "제어, 시연 수집·정책 학습·실로봇 실행",
           "x": [
             542.0,
@@ -7717,7 +7873,7 @@
           "end": 733.128
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "1.",
           "x": [
             542.0,
@@ -7736,7 +7892,7 @@
           "end": 550.3358
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "손끝 힘·토크를 손목 좌표계로 변환",
           "x": [
             562.0,
@@ -7772,7 +7928,7 @@
           "end": 729.2089
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "2.",
           "x": [
             542.0,
@@ -7791,7 +7947,7 @@
           "end": 550.3358
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "변환한 손끝 신호와 손목 F/T 피드백을 결합해 순응",
           "x": [
             562.0,
@@ -7837,7 +7993,7 @@
           "end": 806.9551
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "제어에 적용",
           "x": [
             562.0,
@@ -7860,7 +8016,7 @@
           "end": 619.2664
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "3.",
           "x": [
             542.0,
@@ -7879,7 +8035,7 @@
           "end": 550.3358
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "시연 데이터로 Diffusion Policy 학습 및 다양한 크기",
           "x": [
             562.0,
@@ -7932,7 +8088,7 @@
           "end": 809.3947
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "물체의 scooping 시연",
           "x": [
             562.0,
@@ -7964,7 +8120,7 @@
           "end": 667.2345
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "지지면 접촉을 이용한 scooping·리프트 시연 및 순응 제어 적용 전후 동작 비교",
           "x": [
             28.0,
@@ -8028,7 +8184,7 @@
           "end": 453.484
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "Force / Torque · ROS TF · Diffusion Policy",
           "x": [
             542.0,
@@ -8087,7 +8243,7 @@
           "end": 716.1376
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "손끝·손목 힘 기반 순응 제어 | 정책 실행 및 제어 적용 전후 비교 영상 제공",
           "x": [
             28.0,
@@ -8148,7 +8304,7 @@
           "end": 328.474
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "영상·상세",
           "x": [
             709.0,
@@ -8160,7 +8316,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 1,
+          "link": 2,
           "rect": [
             709.0,
             538.4417,
@@ -8170,7 +8326,7 @@
           "end": 746.5056
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -8212,7 +8368,7 @@
           "end": 146.632
         },
         {
-          "line": 19,
+          "line": 20,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -8236,7 +8392,7 @@
           "end": 740.0899
         },
         {
-          "line": 20,
+          "line": 21,
           "text": "07 / 11",
           "x": [
             771.8898,
@@ -8261,6 +8417,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            710.3468017578125,
+            20.0,
+            103.54296875,
+            27.0
+          ],
+          "href": "https://r-ush.github.io/scooping_robotic_hand/",
+          "label": "연구 페이지",
+          "direct": true
+        },
         {
           "rect": [
             28.0,
@@ -8335,7 +8502,7 @@
       "id": "human-corrections",
       "title": "Learning from Human Corrections",
       "svg": "slides/page-08.svg",
-      "text": "06  /  HUMAN CORRECTIONS / RESIDUAL LEARNING\nLearning from Human Corrections\n삽입 작업 중 사람의 물리적 교정을 반영하는 온라인 residual 학습 구현\n사람이 교정한 동작을 학습에 반영\n고정된 기본 정책 위에 residual 모델 구성 및 물리적\n교정 데이터 기반 온라인 학습·실행 루프 구현\n1.\n기본 정책 출력에 residual head의 Δpose를 더하는\n구조 적용\n2.\n사람이 교정한 로봇 위치를 학습 타깃으로 사용\n3.\nActor-learner 비동기 처리·출력 제한 적용 및 삽입\n작업 평가\n기존 목표 및 뒤쪽 3 cm 이동 조건에서 base + residual의 box insertion 평가\nResidual Policy · Online DAgger · PyTorch\n기존 목표·뒤쪽 3 cm 이동 조건 평가 | 이동 조건은 base 학습 위치 밖, residual zero-shot은 미검증\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n08 / 11\n",
+      "text": "06  /  HUMAN CORRECTIONS / RESIDUAL LEARNING\n연구 페이지\nLearning from Human Corrections\n삽입 작업 중 사람의 물리적 교정을 반영하는 온라인 residual 학습 구현\nbase action\nresidual action\n삽입 저항\n사람의 물리적 교정 · 청록색 화살표: 교정 벡터\n목표를 뒤로 3 cm 이동한 실행 · 흰색 화살표: base,\n주황색: residual\n사람이 교정한 동작을 학습에 반영\n고정된 기본 정책 위에 residual 모델 구성 및 물리적 교정 데이터 기반 온라인 학습·실행\n루프 구현\n1.\n기본 정책 출력에 residual head의 Δpose를 더하는 구조 적용\n2.\n사람이 교정한 로봇 위치를 학습 타깃으로 사용\n3.\nActor-learner 비동기 처리·출력 제한 적용 및 삽입 작업 평가\n기존 목표 및 뒤쪽 3 cm 이동 조건에서 base + residual의 box insertion 평가\nResidual Policy · Online DAgger · PyTorch\n기존 목표·뒤쪽 3 cm 이동 조건 평가 | 이동 조건은 base 학습 위치 밖, residual zero-shot은 미검증\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n08 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -8400,6 +8567,29 @@
         },
         {
           "line": 1,
+          "text": "연구 페이지",
+          "x": [
+            724.3468,
+            735.8468,
+            747.3468,
+            751.3948,
+            762.8948,
+            774.3948
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            724.3468,
+            28.1772,
+            61.548,
+            11.5
+          ],
+          "end": 785.8948
+        },
+        {
+          "line": 2,
           "text": "Learning from Human Corrections",
           "x": [
             28.0,
@@ -8447,7 +8637,7 @@
           "end": 494.4025
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "삽입 작업 중 사람의 물리적 교정을 반영하는 온라인 residual 학습 구현",
           "x": [
             28.0,
@@ -8507,380 +8697,555 @@
           "end": 402.7978
         },
         {
-          "line": 3,
-          "text": "사람이 교정한 동작을 학습에 반영",
+          "line": 4,
+          "text": "base action",
           "x": [
-            542.0,
-            554.0,
-            566.0,
-            578.0,
-            582.224,
-            594.224,
-            606.224,
-            618.224,
-            622.448,
-            634.448,
-            646.448,
-            658.448,
-            662.672,
-            674.672,
-            686.672,
-            698.672,
-            702.896,
-            714.896
+            39.0,
+            45.0096,
+            50.2224,
+            54.6576,
+            59.9376,
+            63.3168,
+            68.5296,
+            73.2048,
+            76.8912,
+            79.5216,
+            85.4736
           ],
-          "y": 140.0,
-          "size": 12.0,
+          "y": 460.16,
+          "size": 9.6,
           "bold": true,
           "link": null,
           "rect": [
-            542.0,
-            130.4023,
-            184.896,
-            12.0
+            39.0,
+            452.4818,
+            52.3104,
+            9.6
           ],
-          "end": 726.896
-        },
-        {
-          "line": 4,
-          "text": "고정된 기본 정책 위에 residual 모델 구성 및 물리적",
-          "x": [
-            542.0,
-            553.2,
-            564.4,
-            575.6,
-            579.5424,
-            590.7424,
-            601.9424,
-            605.8848,
-            617.0848,
-            628.2848,
-            632.2272,
-            643.4272,
-            654.6272,
-            658.5696,
-            662.5344,
-            668.5264,
-            673.376,
-            676.1312,
-            682.8736,
-            689.3472,
-            695.1712,
-            697.9264,
-            701.8688,
-            713.0688,
-            724.2688,
-            728.2112,
-            739.4112,
-            750.6112,
-            754.5536,
-            765.7535,
-            769.696,
-            780.896,
-            792.0959
-          ],
-          "y": 171.2,
-          "size": 11.2,
-          "bold": false,
-          "link": null,
-          "rect": [
-            542.0,
-            162.2422,
-            261.296,
-            11.2
-          ],
-          "end": 803.296
+          "end": 91.3104
         },
         {
           "line": 5,
-          "text": "교정 데이터 기반 온라인 학습·실행 루프 구현",
+          "text": "residual action",
           "x": [
-            542.0,
-            553.2,
-            564.4,
-            568.3424,
-            579.5424,
-            590.7424,
-            601.9424,
-            605.8848,
-            617.0848,
-            628.2848,
-            632.2272,
-            643.4272,
-            654.6272,
-            665.8272,
-            669.7696,
-            680.9696,
-            692.1696,
-            694.6224,
-            705.8224,
-            717.0224,
-            720.9648,
-            732.1648,
-            743.3647,
-            747.3072,
-            758.5072
+            116.3172,
+            120.0996,
+            125.3796,
+            129.8148,
+            132.4452,
+            138.4548,
+            144.2916,
+            149.5044,
+            152.1348,
+            155.514,
+            160.7268,
+            165.402,
+            169.0884,
+            171.7188,
+            177.6708
           ],
-          "y": 188.7,
+          "y": 460.16,
+          "size": 9.6,
+          "bold": true,
+          "link": null,
+          "rect": [
+            116.3172,
+            452.4818,
+            67.1904,
+            9.6
+          ],
+          "end": 183.5076
+        },
+        {
+          "line": 6,
+          "text": "삽입 저항",
+          "x": [
+            208.5172,
+            218.1172,
+            227.7172,
+            231.0964,
+            240.6964
+          ],
+          "y": 460.16,
+          "size": 9.6,
+          "bold": true,
+          "link": null,
+          "rect": [
+            208.5172,
+            452.4818,
+            41.7792,
+            9.6
+          ],
+          "end": 250.2964
+        },
+        {
+          "line": 7,
+          "text": "사람의 물리적 교정 · 청록색 화살표: 교정 벡터",
+          "x": [
+            366.0,
+            375.2,
+            384.4,
+            393.6,
+            396.8384,
+            406.0384,
+            415.2384,
+            424.4384,
+            427.6768,
+            436.8768,
+            446.0768,
+            449.3152,
+            451.33,
+            454.5684,
+            463.7684,
+            472.9684,
+            482.1684,
+            485.4068,
+            494.6068,
+            503.8068,
+            513.0068,
+            515.0216,
+            518.26,
+            527.46,
+            536.66,
+            539.8984,
+            549.0984
+          ],
+          "y": 459.2,
+          "size": 9.2,
+          "bold": false,
+          "link": null,
+          "rect": [
+            366.0,
+            451.8418,
+            192.2984,
+            9.2
+          ],
+          "end": 558.2984
+        },
+        {
+          "line": 8,
+          "text": "목표를 뒤로 3 cm 이동한 실행 · 흰색 화살표: base,",
+          "x": [
+            597.0,
+            606.2,
+            615.4,
+            624.6,
+            627.8384,
+            637.0384,
+            646.2384,
+            649.4768,
+            654.546,
+            657.7844,
+            662.136,
+            670.232,
+            673.4704,
+            682.6704,
+            691.8704,
+            701.0704,
+            704.3088,
+            713.5088,
+            722.7088,
+            725.9472,
+            727.962,
+            731.2004,
+            740.4004,
+            749.6004,
+            752.8388,
+            762.0388,
+            771.2388,
+            780.4388,
+            782.4536,
+            785.692,
+            791.2212,
+            796.0052,
+            799.9888,
+            804.9108
+          ],
+          "y": 459.2,
+          "size": 9.2,
+          "bold": false,
+          "link": null,
+          "rect": [
+            597.0,
+            451.8418,
+            209.9255,
+            9.2
+          ],
+          "end": 806.9255
+        },
+        {
+          "line": 9,
+          "text": "주황색: residual",
+          "x": [
+            597.0,
+            606.2,
+            615.4,
+            624.6,
+            626.6148,
+            629.8532,
+            633.11,
+            638.032,
+            642.0156,
+            644.2788,
+            649.8172,
+            655.1348,
+            659.9188
+          ],
+          "y": 472.2,
+          "size": 9.2,
+          "bold": false,
+          "link": null,
+          "rect": [
+            597.0,
+            464.8418,
+            65.182,
+            9.2
+          ],
+          "end": 662.182
+        },
+        {
+          "line": 10,
+          "text": "사람이 교정한 동작을 학습에 반영",
+          "x": [
+            366.0,
+            378.5,
+            391.0,
+            403.5,
+            407.9,
+            420.4,
+            432.9,
+            445.4,
+            449.8,
+            462.3,
+            474.8,
+            487.3,
+            491.7,
+            504.2,
+            516.7,
+            529.2,
+            533.6,
+            546.1
+          ],
+          "y": 138.5,
+          "size": 12.5,
+          "bold": true,
+          "link": null,
+          "rect": [
+            366.0,
+            128.5024,
+            192.6,
+            12.5
+          ],
+          "end": 558.6
+        },
+        {
+          "line": 11,
+          "text": "고정된 기본 정책 위에 residual 모델 구성 및 물리적 교정 데이터 기반 온라인 학습·실행",
+          "x": [
+            366.0,
+            377.2,
+            388.4,
+            399.6,
+            403.5424,
+            414.7424,
+            425.9424,
+            429.8848,
+            441.0848,
+            452.2848,
+            456.2272,
+            467.4272,
+            478.6272,
+            482.5696,
+            486.5344,
+            492.5264,
+            497.376,
+            500.1312,
+            506.8736,
+            513.3472,
+            519.1712,
+            521.9264,
+            525.8688,
+            537.0688,
+            548.2688,
+            552.2112,
+            563.4112,
+            574.6112,
+            578.5536,
+            589.7535,
+            593.696,
+            604.896,
+            616.0959,
+            627.296,
+            631.2384,
+            642.4384,
+            653.6384,
+            657.5808,
+            668.7808,
+            679.9808,
+            691.1808,
+            695.1233,
+            706.3232,
+            717.5233,
+            721.4657,
+            732.6657,
+            743.8657,
+            755.0657,
+            759.0082,
+            770.2081,
+            781.4082,
+            783.861,
+            795.061
+          ],
+          "y": 163.2,
           "size": 11.2,
           "bold": false,
           "link": null,
           "rect": [
-            542.0,
-            179.7422,
-            227.7072,
+            366.0,
+            154.2422,
+            440.261,
             11.2
           ],
-          "end": 769.7072
-        },
-        {
-          "line": 6,
-          "text": "1.",
-          "x": [
-            542.0,
-            547.742
-          ],
-          "y": 221.415,
-          "size": 9.9,
-          "bold": true,
-          "link": null,
-          "rect": [
-            542.0,
-            213.4969,
-            8.3358,
-            9.9
-          ],
-          "end": 550.3358
-        },
-        {
-          "line": 7,
-          "text": "기본 정책 출력에 residual head의 Δpose를 더하는",
-          "x": [
-            562.0,
-            572.7,
-            583.4,
-            587.1664,
-            597.8664,
-            608.5664,
-            612.3328,
-            623.0328,
-            633.7328,
-            644.4328,
-            648.1992,
-            651.987,
-            657.7115,
-            662.3446,
-            664.9768,
-            671.4182,
-            677.6028,
-            683.1668,
-            685.799,
-            689.5654,
-            695.7607,
-            701.4852,
-            707.0492,
-            713.4906,
-            724.1906,
-            727.957,
-            734.9976,
-            741.4283,
-            747.8376,
-            752.4707,
-            758.1953,
-            768.8953,
-            772.6616,
-            783.3616,
-            794.0616
-          ],
-          "y": 223.7,
-          "size": 10.7,
-          "bold": false,
-          "link": null,
-          "rect": [
-            562.0,
-            215.1421,
-            242.7617,
-            10.7
-          ],
-          "end": 804.7617
-        },
-        {
-          "line": 8,
-          "text": "구조 적용",
-          "x": [
-            562.0,
-            572.7,
-            583.4,
-            587.1664,
-            597.8664
-          ],
-          "y": 240.2,
-          "size": 10.7,
-          "bold": false,
-          "link": null,
-          "rect": [
-            562.0,
-            231.6421,
-            46.5664,
-            10.7
-          ],
-          "end": 608.5664
-        },
-        {
-          "line": 9,
-          "text": "2.",
-          "x": [
-            542.0,
-            547.742
-          ],
-          "y": 264.415,
-          "size": 9.9,
-          "bold": true,
-          "link": null,
-          "rect": [
-            542.0,
-            256.4969,
-            8.3358,
-            9.9
-          ],
-          "end": 550.3358
-        },
-        {
-          "line": 10,
-          "text": "사람이 교정한 로봇 위치를 학습 타깃으로 사용",
-          "x": [
-            562.0,
-            572.7,
-            583.4,
-            594.1,
-            597.8664,
-            608.5664,
-            619.2664,
-            629.9664,
-            633.7328,
-            644.4328,
-            655.1328,
-            658.8992,
-            669.5992,
-            680.2992,
-            690.9992,
-            694.7656,
-            705.4656,
-            716.1656,
-            719.932,
-            730.632,
-            741.332,
-            752.032,
-            762.732,
-            766.4984,
-            777.1984
-          ],
-          "y": 266.7,
-          "size": 10.7,
-          "bold": false,
-          "link": null,
-          "rect": [
-            562.0,
-            258.1421,
-            225.8984,
-            10.7
-          ],
-          "end": 787.8984
-        },
-        {
-          "line": 11,
-          "text": "3.",
-          "x": [
-            542.0,
-            547.742
-          ],
-          "y": 290.915,
-          "size": 9.9,
-          "bold": true,
-          "link": null,
-          "rect": [
-            542.0,
-            282.9969,
-            8.3358,
-            9.9
-          ],
-          "end": 550.3358
+          "end": 806.261
         },
         {
           "line": 12,
-          "text": "Actor-learner 비동기 처리·출력 제한 적용 및 삽입",
+          "text": "루프 구현",
           "x": [
-            562.0,
-            569.0406,
-            574.1017,
-            577.7932,
-            584.2025,
-            587.9903,
-            592.3773,
-            595.0095,
-            600.734,
-            606.298,
-            610.0858,
-            616.2704,
-            621.9949,
-            625.7827,
-            629.5491,
-            640.2491,
-            650.9491,
-            661.6491,
-            665.4155,
-            676.1155,
-            686.8155,
-            689.1588,
-            699.8588,
-            710.5588,
-            714.3252,
-            725.0251,
-            735.7252,
-            739.4916,
-            750.1916,
-            760.8916,
-            764.658,
-            775.358,
-            779.1244,
-            789.8243
+            366.0,
+            377.2,
+            388.4,
+            392.3424,
+            403.5424
           ],
-          "y": 293.2,
-          "size": 10.7,
+          "y": 180.2,
+          "size": 11.2,
           "bold": false,
           "link": null,
           "rect": [
-            562.0,
-            284.6421,
-            238.5244,
-            10.7
+            366.0,
+            171.2422,
+            48.7424,
+            11.2
           ],
-          "end": 800.5244
+          "end": 414.7424
         },
         {
           "line": 13,
-          "text": "작업 평가",
+          "text": "1.",
           "x": [
-            562.0,
-            572.7,
-            583.4,
-            587.1664,
-            597.8664
+            366.0,
+            371.742
           ],
-          "y": 309.7,
-          "size": 10.7,
-          "bold": false,
+          "y": 204.415,
+          "size": 9.9,
+          "bold": true,
           "link": null,
           "rect": [
-            562.0,
-            301.1421,
-            46.5664,
-            10.7
+            366.0,
+            196.4969,
+            8.3358,
+            9.9
           ],
-          "end": 608.5664
+          "end": 374.3358
         },
         {
           "line": 14,
+          "text": "기본 정책 출력에 residual head의 Δpose를 더하는 구조 적용",
+          "x": [
+            386.0,
+            396.5,
+            407.0,
+            410.696,
+            421.196,
+            431.696,
+            435.392,
+            445.892,
+            456.392,
+            466.892,
+            470.588,
+            474.305,
+            479.9225,
+            484.469,
+            487.052,
+            493.373,
+            499.442,
+            504.902,
+            507.485,
+            511.181,
+            517.2605,
+            522.878,
+            528.338,
+            534.659,
+            545.159,
+            548.855,
+            555.764,
+            562.0745,
+            568.364,
+            572.9105,
+            578.528,
+            589.028,
+            592.724,
+            603.224,
+            613.724,
+            624.224,
+            627.92,
+            638.42,
+            648.92,
+            652.616,
+            663.116
+          ],
+          "y": 206.5,
+          "size": 10.5,
+          "bold": false,
+          "link": null,
+          "rect": [
+            386.0,
+            198.102,
+            287.616,
+            10.5
+          ],
+          "end": 673.616
+        },
+        {
+          "line": 15,
+          "text": "2.",
+          "x": [
+            366.0,
+            371.742
+          ],
+          "y": 225.915,
+          "size": 9.9,
+          "bold": true,
+          "link": null,
+          "rect": [
+            366.0,
+            217.9969,
+            8.3358,
+            9.9
+          ],
+          "end": 374.3358
+        },
+        {
+          "line": 16,
+          "text": "사람이 교정한 로봇 위치를 학습 타깃으로 사용",
+          "x": [
+            386.0,
+            396.5,
+            407.0,
+            417.5,
+            421.196,
+            431.696,
+            442.196,
+            452.696,
+            456.392,
+            466.892,
+            477.392,
+            481.088,
+            491.588,
+            502.088,
+            512.588,
+            516.284,
+            526.784,
+            537.284,
+            540.98,
+            551.48,
+            561.98,
+            572.48,
+            582.98,
+            586.676,
+            597.176
+          ],
+          "y": 228.0,
+          "size": 10.5,
+          "bold": false,
+          "link": null,
+          "rect": [
+            386.0,
+            219.602,
+            221.676,
+            10.5
+          ],
+          "end": 607.676
+        },
+        {
+          "line": 17,
+          "text": "3.",
+          "x": [
+            366.0,
+            371.742
+          ],
+          "y": 247.415,
+          "size": 9.9,
+          "bold": true,
+          "link": null,
+          "rect": [
+            366.0,
+            239.4969,
+            8.3358,
+            9.9
+          ],
+          "end": 374.3358
+        },
+        {
+          "line": 18,
+          "text": "Actor-learner 비동기 처리·출력 제한 적용 및 삽입 작업 평가",
+          "x": [
+            386.0,
+            392.909,
+            397.8755,
+            401.498,
+            407.7875,
+            411.5045,
+            415.8095,
+            418.3925,
+            424.01,
+            429.47,
+            433.187,
+            439.256,
+            444.8735,
+            448.5905,
+            452.2865,
+            462.7865,
+            473.2865,
+            483.7865,
+            487.4825,
+            497.9825,
+            508.4825,
+            510.782,
+            521.282,
+            531.782,
+            535.478,
+            545.978,
+            556.478,
+            560.174,
+            570.674,
+            581.174,
+            584.87,
+            595.37,
+            599.066,
+            609.566,
+            620.066,
+            623.762,
+            634.262,
+            644.762,
+            648.458,
+            658.958
+          ],
+          "y": 249.5,
+          "size": 10.5,
+          "bold": false,
+          "link": null,
+          "rect": [
+            386.0,
+            241.102,
+            283.458,
+            10.5
+          ],
+          "end": 669.458
+        },
+        {
+          "line": 19,
           "text": "기존 목표 및 뒤쪽 3 cm 이동 조건에서 base + residual의 box insertion 평가",
           "x": [
             28.0,
@@ -8941,78 +9306,78 @@
             425.8719,
             437.8719
           ],
-          "y": 472.0,
+          "y": 499.0,
           "size": 12.0,
           "bold": true,
           "link": null,
           "rect": [
             28.0,
-            462.4023,
+            489.4023,
             421.8719,
             12.0
           ],
           "end": 449.8719
         },
         {
-          "line": 15,
+          "line": 20,
           "text": "Residual Policy · Online DAgger · PyTorch",
           "x": [
-            542.0,
-            547.612,
-            552.534,
-            556.5176,
-            558.7808,
-            564.3192,
-            569.6368,
-            574.4208,
-            576.684,
-            579.9224,
-            585.1756,
-            590.6864,
-            592.9496,
-            595.2128,
-            599.5644,
-            604.1,
-            607.3384,
-            609.3532,
-            612.5916,
-            619.7032,
-            625.0208,
-            627.284,
-            629.5472,
-            634.8648,
-            639.7868,
-            643.0252,
-            649.6216,
-            655.6752,
-            661.2136,
-            666.752,
-            671.674,
-            674.9308,
-            678.1692,
-            680.184,
-            683.4224,
-            688.6756,
-            693.2112,
-            698.124,
-            703.6348,
-            706.8916,
-            711.2432
+            28.0,
+            33.612,
+            38.534,
+            42.5176,
+            44.7808,
+            50.3192,
+            55.6368,
+            60.4208,
+            62.684,
+            65.9224,
+            71.1756,
+            76.6864,
+            78.9496,
+            81.2128,
+            85.5644,
+            90.1,
+            93.3384,
+            95.3532,
+            98.5916,
+            105.7032,
+            111.0208,
+            113.284,
+            115.5472,
+            120.8648,
+            125.7868,
+            129.0252,
+            135.6216,
+            141.6752,
+            147.2136,
+            152.752,
+            157.674,
+            160.9308,
+            164.1692,
+            166.184,
+            169.4224,
+            174.6756,
+            179.2112,
+            184.124,
+            189.6348,
+            192.8916,
+            197.2432
           ],
-          "y": 497.2,
+          "y": 517.2,
           "size": 9.2,
           "bold": false,
           "link": null,
           "rect": [
-            542.0,
-            489.8418,
+            28.0,
+            509.8418,
             174.57,
             9.2
           ],
-          "end": 716.57
+          "end": 202.57
         },
         {
-          "line": 16,
+          "line": 21,
           "text": "기존 목표·뒤쪽 3 cm 이동 조건 평가 | 이동 조건은 base 학습 위치 밖, residual zero-shot은 미검증",
           "x": [
             28.0,
@@ -9098,7 +9463,7 @@
           "end": 425.188
         },
         {
-          "line": 17,
+          "line": 22,
           "text": "영상·상세",
           "x": [
             709.0,
@@ -9110,7 +9475,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 1,
+          "link": 4,
           "rect": [
             709.0,
             538.4417,
@@ -9120,7 +9485,7 @@
           "end": 746.5056
         },
         {
-          "line": 18,
+          "line": 23,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -9162,7 +9527,7 @@
           "end": 146.632
         },
         {
-          "line": 19,
+          "line": 24,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -9186,7 +9551,7 @@
           "end": 740.0899
         },
         {
-          "line": 20,
+          "line": 25,
           "text": "08 / 11",
           "x": [
             771.8898,
@@ -9213,10 +9578,41 @@
       "links": [
         {
           "rect": [
+            710.3468017578125,
+            20.0,
+            103.54296875,
+            27.0
+          ],
+          "href": "https://r-ush.github.io/contact_residual_learning/",
+          "label": "연구 페이지",
+          "direct": true
+        },
+        {
+          "rect": [
             28.0,
             125.99996948242188,
-            491.0,
+            318.0,
             318.0
+          ],
+          "href": "https://r-ush.github.io/portfolio/hardware-first/projects/human-corrections/",
+          "label": ""
+        },
+        {
+          "rect": [
+            366.0,
+            286.9999694824219,
+            217.0,
+            157.0
+          ],
+          "href": "https://r-ush.github.io/portfolio/hardware-first/projects/human-corrections/",
+          "label": ""
+        },
+        {
+          "rect": [
+            597.0,
+            286.9999694824219,
+            217.0,
+            157.0
           ],
           "href": "https://r-ush.github.io/portfolio/hardware-first/projects/human-corrections/",
           "label": ""
@@ -9245,14 +9641,25 @@
       "media": [
         {
           "rect": [
-            28,
-            126,
-            491,
-            318
+            366,
+            287,
+            217,
+            157
           ],
           "video": "https://r-ush.github.io/contact_residual_learning/static/videos/human_guidance_raw.mp4",
           "poster": "/assets/human-corrections.jpg",
           "caption": "사람의 물리적 교정 · 청록색 화살표: 교정 벡터"
+        },
+        {
+          "rect": [
+            597,
+            287,
+            217,
+            157
+          ],
+          "video": "https://r-ush.github.io/contact_residual_learning/static/videos/evaluation_back_raw.mp4",
+          "poster": "/assets/human-corrections-evaluation.jpg",
+          "caption": "목표를 뒤로 3 cm 이동한 base + residual 실행 · 흰색 화살표: base action, 주황색 화살표: residual action · base 학습 위치 밖의 평가, residual의 zero-shot 일반화는 미검증"
         }
       ],
       "extras": [
@@ -9263,8 +9670,8 @@
         },
         {
           "video": "https://r-ush.github.io/contact_residual_learning/static/videos/evaluation_back_raw.mp4",
-          "poster": "",
-          "caption": "목표를 뒤로 3 cm 이동한 base + residual 실행 · base 학습 위치 밖의 평가, residual의 zero-shot 일반화는 미검증"
+          "poster": "/assets/human-corrections-evaluation.jpg",
+          "caption": "목표를 뒤로 3 cm 이동한 base + residual 실행 · 흰색 화살표: base action, 주황색 화살표: residual action · base 학습 위치 밖의 평가, residual의 zero-shot 일반화는 미검증"
         }
       ],
       "evidence": [
@@ -9285,7 +9692,7 @@
       "id": "sim-to-real",
       "title": "Grasping with RL",
       "svg": "slides/page-09.svg",
-      "text": "07  /  SYSTEM ID / SIM-TO-REAL\nGrasping with RL\n실제 팔·제어기의 순응 응답을 반영한 RL 학습 환경 구축 및 실로봇 파지·리프트 구현\n물체 자세·목표 위치를 표시한 파지·리프트\n접촉 중 순응 응답 (리프트 미완료)\n팔·제어기 응답 식별, 임피던스 제어 모델의 시뮬레이션 통합, RL 학습·실로봇\n실행 구현\nDoosan M0609·AIDIN 로봇 손의 물체 파지·테이블 리프트 시연\n1.\n팔·하중·마찰·지연을 포함한 폐루프 응답 식별\n2.\n접촉 충격 완화를 위한 임피던스 제어 응답을 Isaac Sim 학습 환경에 반영\n3.\n정책과 로봇 간 관측·명령 연동 및 손끝 관측 순서 대조\n왼쪽: 실물 파지·리프트 | 오른쪽: 별도 RL 실행의 접촉 응답 관찰 (해당 시도는 리프트 미완료)\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n09 / 11\n",
+      "text": "07  /  SYSTEM ID / SIM-TO-REAL\n연구 페이지\nGrasping with RL\n실제 팔·제어기의 순응 응답을 반영한 RL 학습 환경 구축 및 실로봇 파지·리프트 구현\n물체 자세·목표 위치를 표시한 파지·리프트\n접촉 중 순응 응답 (리프트 미완료)\n팔·제어기 응답 식별, 임피던스 제어 모델의 시뮬레이션 통합, RL 학습·실로봇\n실행 구현\nDoosan M0609·AIDIN 로봇 손의 물체 파지·테이블 리프트 시연\n1.\n팔·하중·마찰·지연을 포함한 폐루프 응답 식별\n2.\n접촉 충격 완화를 위한 임피던스 제어 응답을 Isaac Sim 학습 환경에 반영\n3.\n정책과 로봇 간 관측·명령 연동 및 손끝 관측 순서 대조\n왼쪽: 실물 파지·리프트 | 오른쪽: 별도 RL 실행의 접촉 응답 관찰 (해당 시도는 리프트 미완료)\n영상·상세\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n09 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -9336,6 +9743,29 @@
         },
         {
           "line": 1,
+          "text": "연구 페이지",
+          "x": [
+            724.3468,
+            735.8468,
+            747.3468,
+            751.3948,
+            762.8948,
+            774.3948
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            724.3468,
+            28.1772,
+            61.548,
+            11.5
+          ],
+          "end": 785.8948
+        },
+        {
+          "line": 2,
           "text": "Grasping with RL",
           "x": [
             28.0,
@@ -9368,7 +9798,7 @@
           "end": 261.2725
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "실제 팔·제어기의 순응 응답을 반영한 RL 학습 환경 구축 및 실로봇 파지·리프트 구현",
           "x": [
             28.0,
@@ -9433,7 +9863,7 @@
           "end": 469.6985
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "물체 자세·목표 위치를 표시한 파지·리프트",
           "x": [
             28.0,
@@ -9473,7 +9903,7 @@
           "end": 201.3832
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "접촉 중 순응 응답 (리프트 미완료)",
           "x": [
             433.0,
@@ -9510,7 +9940,7 @@
           "end": 574.4041
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "팔·제어기 응답 식별, 임피던스 제어 모델의 시뮬레이션 통합, RL 학습·실로봇",
           "x": [
             28.0,
@@ -9571,7 +10001,7 @@
           "end": 406.8875
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "실행 구현",
           "x": [
             28.0,
@@ -9593,7 +10023,7 @@
           "end": 76.3072
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "Doosan M0609·AIDIN 로봇 손의 물체 파지·테이블 리프트 시연",
           "x": [
             28.0,
@@ -9651,7 +10081,7 @@
           "end": 358.4985
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "1.",
           "x": [
             433.0,
@@ -9670,7 +10100,7 @@
           "end": 441.3358
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "팔·하중·마찰·지연을 포함한 폐루프 응답 식별",
           "x": [
             453.0,
@@ -9712,7 +10142,7 @@
           "end": 663.6825
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "2.",
           "x": [
             433.0,
@@ -9731,7 +10161,7 @@
           "end": 441.3358
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "접촉 충격 완화를 위한 임피던스 제어 응답을 Isaac Sim 학습 환경에 반영",
           "x": [
             453.0,
@@ -9792,7 +10222,7 @@
           "end": 796.9485
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "3.",
           "x": [
             433.0,
@@ -9811,7 +10241,7 @@
           "end": 441.3358
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "정책과 로봇 간 관측·명령 연동 및 손끝 관측 순서 대조",
           "x": [
             453.0,
@@ -9859,7 +10289,7 @@
           "end": 709.0635
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "왼쪽: 실물 파지·리프트 | 오른쪽: 별도 RL 실행의 접촉 응답 관찰 (해당 시도는 리프트 미완료)",
           "x": [
             28.0,
@@ -9932,7 +10362,7 @@
           "end": 401.716
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "영상·상세",
           "x": [
             709.0,
@@ -9944,7 +10374,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 2,
+          "link": 3,
           "rect": [
             709.0,
             538.4417,
@@ -9954,7 +10384,7 @@
           "end": 746.5056
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -9996,7 +10426,7 @@
           "end": 146.632
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -10020,7 +10450,7 @@
           "end": 740.0899
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "09 / 11",
           "x": [
             771.8898,
@@ -10045,6 +10475,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            710.3468017578125,
+            20.0,
+            103.54296875,
+            27.0
+          ],
+          "href": "https://r-ush.github.io/scooping_robotic_hand/rl/",
+          "label": "연구 페이지",
+          "direct": true
+        },
         {
           "rect": [
             28.0,

@@ -87,7 +87,7 @@ test('portfolio dashboard authenticates in memory, labels examples, and renders 
 });
 test('research changes, source previews and deliberate video controls record specific content', async () => {
   const b = await browser();
-  b.document.getElementById('page-count').textContent = '06 / 11';
+  b.document.getElementById('page-count').textContent = '08 / 11';
   b.document.getElementById('page-title').textContent = 'PALM-Gripper';
   await setImmediate(); b.tick();
   assert.equal(b.events().some(e => e.type === 'view' && e.target === 'palm-gripper'), true);
@@ -103,7 +103,7 @@ test('research changes, source previews and deliberate video controls record spe
   seek.dispatchEvent(new b.window.Event('change', { bubbles: true })); b.tick();
   assert.equal(b.events().some(e => e.type === 'video-seek'), true);
   const bundle = JSON.parse(b.document.getElementById('deck-data').textContent);
-  const proof = bundle.pages[5].evidence[0];
+  const proof = bundle.pages.find(page => page.id === 'palm-gripper').evidence[0];
   const title = b.document.createElement('h2'); title.id = 'evidence-title'; title.textContent = proof.title;
   b.document.getElementById('evidence-panel').hidden = false; b.document.getElementById('evidence-body').append(title);
   await setImmediate(); b.tick(2); b.tick();

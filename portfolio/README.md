@@ -6,6 +6,11 @@ The alternate, hardware-first order is https://r-ush.github.io/portfolio/hardwar
 KR / EN changes the current document without a separate English route.
 Both original CVs are downloadable from either order.
 
+The default order is RL, IL, Human Corrections, Bilateral Teleoperation, ReC, PALM,
+Collision. The Human Corrections page keeps the drawn base/residual action arrows
+visible next to the correction and evaluation videos. Each research page has a button
+at the top right that opens its project page, or the paper when there is none.
+
 ReC keeps the original shelf-stowing video on the left. The right video joins
 02:53-03:53 followed by 25:00-26:00 into one two-minute RGMC edit. Original
 Trial 1 / Trial 3 and x2 annotations are retained, with no extra speed change.

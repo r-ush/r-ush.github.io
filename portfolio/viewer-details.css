@@ -29,3 +29,4 @@
 @media(max-width:720px){.topbar nav>button{font-size:10px;padding:6px 4px}.topbar .evidence-launcher{font-size:14px;padding:4px 8px;min-width:106px;min-height:32px;margin-left:5px;gap:6px}.evidence-launcher-icon{display:none}.media-controls{gap:4px;padding:3px 4px;min-height:29px}.media-time{font-size:9px;min-width:54px}.media-controls button{font-size:10px;min-width:25px;padding:3px}.media-expand{display:none}.evidence-body h2{font-size:17px}.evidence-description{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.page-desk,.page-desk .page-frame,.evidence-panel,.evidence-panel .evidence-body{transition:none}.evidence-panel .evidence-body{filter:none}}
 @media print{.evidence-panel,.media-controls{display:none!important}.page-desk{width:100%!important;height:auto!important}}
+.page-link.page-button{border-radius:.35rem;transition:box-shadow .15s}.page-link.page-button:hover,.page-link.page-button:focus-visible{background:none;box-shadow:0 0 0 3px #087f8c55}

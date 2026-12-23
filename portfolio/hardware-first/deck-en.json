@@ -1,7 +1,7 @@
 {
   "width": 841.8897705078125,
   "height": 595.2755737304688,
-  "pdf_sha256": "384c2e8bbb4bf233e16cd78a0f8582d309b8a5fa2d78b2cb3010cf7302a3c7a3",
+  "pdf_sha256": "aa203562902e1ac7fa6ff0878b13e35c0c4feb7a459ced11304129af4ab6e7b7",
   "language": "en",
   "pdf_file": "portfolio-en.pdf",
   "download_name": "Seunghwan_Um_Robotics_Portfolio_Hardware_First.pdf",
@@ -3209,7 +3209,7 @@
       "id": "rec-gripper",
       "title": "ReC-Gripper",
       "svg": "slides-en/page-03.svg",
-      "text": "01  /  RECONFIGURABLE GRIPPER\nReC-Gripper\nA reconfigurable suction-and-finger gripper for shelf picking and stowing.\nReC-Gripper shelf stowing\nRGMC · 02:53-03:53 + 25:00-26:00 (original x2)\nMechanism design, picking/stowing experiments, analysis, and\nfirst-author paper preparation.\nIEEE Robotics and Automation Letters · Presented at ICRA 2024\n1.\nDesigned a reconfigurable mechanism combining suction and fingers.\n2.\nImplemented configuration changes for shelf approach and grasping.\n3.\nEvaluated shelf picking and stowing with the physical gripper.\n[2] Um, S., et al. \"ReC-Gripper: A Reconfigurable Combined Suction and Fingered Gripper for Various Logistics Picking and Stowing Tasks\" IEEE Robotics and Automation Letters (2024).\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n03 / 11\n",
+      "text": "01  /  RECONFIGURABLE GRIPPER\nRead paper\nReC-Gripper\nA reconfigurable suction-and-finger gripper for shelf picking and stowing.\nReC-Gripper shelf stowing\nRGMC · 02:53-03:53 + 25:00-26:00 (original x2)\nMechanism design, picking/stowing experiments, analysis, and\nfirst-author paper preparation.\nIEEE Robotics and Automation Letters · Presented at ICRA 2024\n1.\nDesigned a reconfigurable mechanism combining suction and fingers.\n2.\nImplemented configuration changes for shelf approach and grasping.\n3.\nEvaluated shelf picking and stowing with the physical gripper.\n[2] Um, S., et al. \"ReC-Gripper: A Reconfigurable Combined Suction and Fingered Gripper for Various Logistics Picking and Stowing Tasks\" IEEE Robotics and Automation Letters (2024).\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n03 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -3259,6 +3259,33 @@
         },
         {
           "line": 1,
+          "text": "Read paper",
+          "x": [
+            723.0609,
+            730.5819,
+            736.9069,
+            743.1514,
+            750.3504,
+            754.3984,
+            761.5974,
+            767.8419,
+            775.0408,
+            781.3658
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            723.0609,
+            28.1772,
+            62.836,
+            11.5
+          ],
+          "end": 785.8969
+        },
+        {
+          "line": 2,
           "text": "ReC-Gripper",
           "x": [
             28.0,
@@ -3286,7 +3313,7 @@
           "end": 194.5255
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "A reconfigurable suction-and-finger gripper for shelf picking and stowing.",
           "x": [
             28.0,
@@ -3377,7 +3404,7 @@
           "end": 423.4016
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "ReC-Gripper shelf stowing",
           "x": [
             28.0,
@@ -3419,7 +3446,7 @@
           "end": 137.802
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "RGMC · 02:53-03:53 + 25:00-26:00 (original x2)",
           "x": [
             433.0,
@@ -3482,7 +3509,7 @@
           "end": 630.11
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "Mechanism design, picking/stowing experiments, analysis, and",
           "x": [
             28.0,
@@ -3559,7 +3586,7 @@
           "end": 352.1818
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "first-author paper preparation.",
           "x": [
             28.0,
@@ -3607,7 +3634,7 @@
           "end": 186.0724
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "IEEE Robotics and Automation Letters",
           "x": [
             28.0,
@@ -3650,7 +3677,7 @@
           "y": 493.5,
           "size": 11.5,
           "bold": true,
-          "link": 5,
+          "link": 6,
           "rect": [
             28.0,
             484.3022,
@@ -3660,7 +3687,7 @@
           "end": 236.6445
         },
         {
-          "line": 7,
+          "line": 8,
           "text": " · Presented at ICRA 2024",
           "x": [
             236.6445,
@@ -3702,7 +3729,7 @@
           "end": 378.2671
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "1.",
           "x": [
             433.0,
@@ -3721,7 +3748,7 @@
           "end": 441.3358
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "Designed a reconfigurable mechanism combining suction and fingers.",
           "x": [
             453.0,
@@ -3804,7 +3831,7 @@
           "end": 788.2756
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "2.",
           "x": [
             433.0,
@@ -3823,7 +3850,7 @@
           "end": 441.3358
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "Implemented configuration changes for shelf approach and grasping.",
           "x": [
             453.0,
@@ -3906,7 +3933,7 @@
           "end": 785.9025
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "3.",
           "x": [
             433.0,
@@ -3925,7 +3952,7 @@
           "end": 441.3358
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "Evaluated shelf picking and stowing with the physical gripper.",
           "x": [
             453.0,
@@ -4004,7 +4031,7 @@
           "end": 749.457
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "[2] Um, S., et al. \"",
           "x": [
             28.0,
@@ -4041,7 +4068,7 @@
           "end": 87.73
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "ReC-Gripper: A Reconfigurable Combined Suction and Fingered Gripper for Various Logistics Picking and Stowing Tasks",
           "x": [
             87.73,
@@ -4163,7 +4190,7 @@
           "y": 560.0,
           "size": 7.5,
           "bold": false,
-          "link": 2,
+          "link": 3,
           "rect": [
             87.73,
             554.0015,
@@ -4173,7 +4200,7 @@
           "end": 498.3552
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "\" IEEE Robotics and Automation Letters (2024).",
           "x": [
             498.3552,
@@ -4236,7 +4263,7 @@
           "end": 658.4204
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "Details",
           "x": [
             709.0,
@@ -4250,7 +4277,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 3,
+          "link": 4,
           "rect": [
             709.0,
             538.4417,
@@ -4260,7 +4287,7 @@
           "end": 737.4504
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -4302,7 +4329,7 @@
           "end": 146.632
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -4326,7 +4353,7 @@
           "end": 740.0899
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "03 / 11",
           "x": [
             771.8898,
@@ -4351,6 +4378,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            709.0609130859375,
+            20.0,
+            104.828857421875,
+            27.0
+          ],
+          "href": "https://doi.org/10.1109/LRA.2023.3330051",
+          "label": "Read paper",
+          "direct": true
+        },
         {
           "rect": [
             28.0,
@@ -4521,7 +4559,7 @@
       "id": "palm-gripper",
       "title": "PALM-Gripper",
       "svg": "slides-en/page-04.svg",
-      "text": "02  /  PARALLEL ADAPTABLE MECHANISM\nPALM-Gripper\nAn integrated parallel-adaptable gripper for varied object shapes and confined shelf access.\nAdaptive finger mechanism\nPALM autonomous picking · Perception, planning, and bin placement\nMechanism design, physical grasping experiments, analysis, and\nfirst-author paper preparation.\nIEEE/ASME T-MECH\n2025 Samsung Humantech Paper Award, Bronze\n1.\nIntegrated parallel and adaptable mechanisms for shelf picking.\n2.\nTested mechanism adaptation during object contact.\n3.\nEvaluated approach and grasping in a physical shelf environment.\n[1] Um, S., et al. \"PALM-Gripper: Integrated Gripper With Parallel Adaptable Mechanism for Shelf Picking in Logistics\" IEEE/ASME Transactions on Mechatronics (2026).\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n04 / 11\n",
+      "text": "02  /  PARALLEL ADAPTABLE MECHANISM\nRead paper\nPALM-Gripper\nAn integrated parallel-adaptable gripper for varied object shapes and confined shelf access.\nAdaptive finger mechanism\nPALM autonomous picking · Perception, planning, and bin placement\nMechanism design, physical grasping experiments, analysis, and\nfirst-author paper preparation.\nIEEE/ASME T-MECH\n2025 Samsung Humantech Paper Award, Bronze\n1.\nIntegrated parallel and adaptable mechanisms for shelf picking.\n2.\nTested mechanism adaptation during object contact.\n3.\nEvaluated approach and grasping in a physical shelf environment.\n[1] Um, S., et al. \"PALM-Gripper: Integrated Gripper With Parallel Adaptable Mechanism for Shelf Picking in Logistics\" IEEE/ASME Transactions on Mechatronics (2026).\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n04 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -4577,6 +4615,33 @@
         },
         {
           "line": 1,
+          "text": "Read paper",
+          "x": [
+            723.0609,
+            730.5819,
+            736.9069,
+            743.1514,
+            750.3504,
+            754.3984,
+            761.5974,
+            767.8419,
+            775.0408,
+            781.3658
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            723.0609,
+            28.1772,
+            62.836,
+            11.5
+          ],
+          "end": 785.8969
+        },
+        {
+          "line": 2,
           "text": "PALM-Gripper",
           "x": [
             28.0,
@@ -4605,7 +4670,7 @@
           "end": 221.6575
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "An integrated parallel-adaptable gripper for varied object shapes and confined shelf access.",
           "x": [
             28.0,
@@ -4714,7 +4779,7 @@
           "end": 519.0022
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "Adaptive finger mechanism",
           "x": [
             28.0,
@@ -4756,7 +4821,7 @@
           "end": 142.5676
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "PALM autonomous picking · Perception, planning, and bin placement",
           "x": [
             433.0,
@@ -4838,7 +4903,7 @@
           "end": 724.4928
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "Mechanism design, physical grasping experiments, analysis, and",
           "x": [
             28.0,
@@ -4917,7 +4982,7 @@
           "end": 360.0706
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "first-author paper preparation.",
           "x": [
             28.0,
@@ -4965,7 +5030,7 @@
           "end": 186.0724
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "IEEE/ASME T-MECH",
           "x": [
             28.0,
@@ -4988,7 +5053,7 @@
           "y": 493.5,
           "size": 11.5,
           "bold": true,
-          "link": 5,
+          "link": 6,
           "rect": [
             28.0,
             484.3022,
@@ -4998,7 +5063,7 @@
           "end": 136.1
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "2025 ",
           "x": [
             28.0,
@@ -5020,7 +5085,7 @@
           "end": 58.728
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "Samsung Humantech Paper Award, Bronze",
           "x": [
             58.728,
@@ -5064,7 +5129,7 @@
           "y": 511.0,
           "size": 11.5,
           "bold": true,
-          "link": 6,
+          "link": 7,
           "rect": [
             58.728,
             501.8022,
@@ -5074,7 +5139,7 @@
           "end": 295.26
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "1.",
           "x": [
             433.0,
@@ -5093,7 +5158,7 @@
           "end": 441.3358
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "Integrated parallel and adaptable mechanisms for shelf picking.",
           "x": [
             453.0,
@@ -5173,7 +5238,7 @@
           "end": 757.647
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "2.",
           "x": [
             433.0,
@@ -5192,7 +5257,7 @@
           "end": 441.3358
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "Tested mechanism adaptation during object contact.",
           "x": [
             453.0,
@@ -5259,7 +5324,7 @@
           "end": 705.5776
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "3.",
           "x": [
             433.0,
@@ -5278,7 +5343,7 @@
           "end": 441.3358
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "Evaluated approach and grasping in a physical shelf environment.",
           "x": [
             453.0,
@@ -5359,7 +5424,7 @@
           "end": 768.2835
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "[1] Um, S., et al. \"",
           "x": [
             28.0,
@@ -5396,7 +5461,7 @@
           "end": 87.73
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "PALM-Gripper: Integrated Gripper With Parallel Adaptable Mechanism for Shelf Picking in Logistics",
           "x": [
             87.73,
@@ -5500,7 +5565,7 @@
           "y": 560.0,
           "size": 7.5,
           "bold": false,
-          "link": 2,
+          "link": 3,
           "rect": [
             87.73,
             554.0015,
@@ -5510,7 +5575,7 @@
           "end": 426.2875
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "\" IEEE/ASME Transactions on Mechatronics (2026).",
           "x": [
             426.2875,
@@ -5575,7 +5640,7 @@
           "end": 597.9026
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "Details",
           "x": [
             709.0,
@@ -5589,7 +5654,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 3,
+          "link": 4,
           "rect": [
             709.0,
             538.4417,
@@ -5599,7 +5664,7 @@
           "end": 737.4504
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -5641,7 +5706,7 @@
           "end": 146.632
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -5665,7 +5730,7 @@
           "end": 740.0899
         },
         {
-          "line": 19,
+          "line": 20,
           "text": "04 / 11",
           "x": [
             771.8898,
@@ -5690,6 +5755,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            709.0609130859375,
+            20.0,
+            104.828857421875,
+            27.0
+          ],
+          "href": "https://doi.org/10.1109/TMECH.2025.3649851",
+          "label": "Read paper",
+          "direct": true
+        },
         {
           "rect": [
             28.0,
@@ -5874,7 +5950,7 @@
       "id": "clutter-bin-picking",
       "title": "Collision-Aware Bin-Picking",
       "svg": "slides-en/page-05.svg",
-      "text": "03  /  ROBOT DESIGN / BIN-PICKING\nCollision-Aware Bin-Picking\nRobot design, control, and grasp strategies that account for interference in heavily cluttered scenes.\nDesign and grasping under interference\nDesign/control experiments and analysis; first-author\nworkshop abstract and co-first-author journal paper.\n1.\nAnalyzed approach and grasp interference in\nheavily cluttered scenes.\n2.\nTested gripper/robot design and control strategies\nin physical picking experiments.\n3.\nDocumented competition experiments in an IROS\nextended abstract and a follow-up journal paper.\nICRA 2024 RGMC Picking in Clutter, 2nd (team) · IROS 2024 Workshop Best\nExtended Abstract · IEEE RA-P 2026\nBin-Picking · Collision Awareness · Grasp Planning\n[3] Um, S., et al. \"Overcoming Heavy Clutter: Utilizing the Hybrid Grasping Network and Gripper\" IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Workshop on\nBenchmarking via Competitions in Robotic Grasping and Manipulation (2024).\n[4] Um, S., et al. \"Toward Reliable Bin-Picking: Collision-Aware Robotic Design and Control Strategy for Heavily Cluttered Environment\" IEEE Robotics and Automation Practice (2026).\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n05 / 11\n",
+      "text": "03  /  ROBOT DESIGN / BIN-PICKING\nRead paper\nCollision-Aware Bin-Picking\nRobot design, control, and grasp strategies that account for interference in heavily cluttered scenes.\nDesign and grasping under interference\nDesign/control experiments and analysis; first-author\nworkshop abstract and co-first-author journal paper.\n1.\nAnalyzed approach and grasp interference in\nheavily cluttered scenes.\n2.\nTested gripper/robot design and control strategies\nin physical picking experiments.\n3.\nDocumented competition experiments in an IROS\nextended abstract and a follow-up journal paper.\nICRA 2024 RGMC Picking in Clutter, 2nd (team) · IROS 2024 Workshop Best\nExtended Abstract · IEEE RA-P 2026\nBin-Picking · Collision Awareness · Grasp Planning\n[3] Um, S., et al. \"Overcoming Heavy Clutter: Utilizing the Hybrid Grasping Network and Gripper\" IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Workshop on\nBenchmarking via Competitions in Robotic Grasping and Manipulation (2024).\n[4] Um, S., et al. \"Toward Reliable Bin-Picking: Collision-Aware Robotic Design and Control Strategy for Heavily Cluttered Environment\" IEEE Robotics and Automation Practice (2026).\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n05 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -5928,6 +6004,33 @@
         },
         {
           "line": 1,
+          "text": "Read paper",
+          "x": [
+            723.0609,
+            730.5819,
+            736.9069,
+            743.1514,
+            750.3504,
+            754.3984,
+            761.5974,
+            767.8419,
+            775.0408,
+            781.3658
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            723.0609,
+            28.1772,
+            62.836,
+            11.5
+          ],
+          "end": 785.8969
+        },
+        {
+          "line": 2,
           "text": "Collision-Aware Bin-Picking",
           "x": [
             28.0,
@@ -5971,7 +6074,7 @@
           "end": 403.3165
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "Robot design, control, and grasp strategies that account for interference in heavily cluttered scenes.",
           "x": [
             28.0,
@@ -6090,7 +6193,7 @@
           "end": 562.3741
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "Design and grasping under interference",
           "x": [
             542.0,
@@ -6145,7 +6248,7 @@
           "end": 771.416
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "Design/control experiments and analysis; first-author",
           "x": [
             542.0,
@@ -6215,7 +6318,7 @@
           "end": 811.7296
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "workshop abstract and co-first-author journal paper.",
           "x": [
             542.0,
@@ -6284,7 +6387,7 @@
           "end": 810.4641
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "1.",
           "x": [
             542.0,
@@ -6303,7 +6406,7 @@
           "end": 550.3358
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "Analyzed approach and grasp interference in",
           "x": [
             562.0,
@@ -6363,7 +6466,7 @@
           "end": 781.5533
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "heavily cluttered scenes.",
           "x": [
             562.0,
@@ -6405,7 +6508,7 @@
           "end": 680.0103
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "2.",
           "x": [
             542.0,
@@ -6424,7 +6527,7 @@
           "end": 550.3358
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "Tested gripper/robot design and control strategies",
           "x": [
             562.0,
@@ -6491,7 +6594,7 @@
           "end": 809.9084
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "in physical picking experiments.",
           "x": [
             562.0,
@@ -6540,7 +6643,7 @@
           "end": 716.6043
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "3.",
           "x": [
             542.0,
@@ -6559,7 +6662,7 @@
           "end": 550.3358
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "Documented competition experiments in an ",
           "x": [
             562.0,
@@ -6617,7 +6720,7 @@
           "end": 781.1146
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "IROS",
           "x": [
             781.1146,
@@ -6628,7 +6731,7 @@
           "y": 309.7,
           "size": 10.7,
           "bold": false,
-          "link": 6,
+          "link": 7,
           "rect": [
             781.1146,
             301.1421,
@@ -6638,7 +6741,7 @@
           "end": 804.6118
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "extended abstract",
           "x": [
             562.0,
@@ -6662,7 +6765,7 @@
           "y": 326.2,
           "size": 10.7,
           "bold": false,
-          "link": 7,
+          "link": 8,
           "rect": [
             562.0,
             317.6421,
@@ -6672,7 +6775,7 @@
           "end": 649.098
         },
         {
-          "line": 14,
+          "line": 15,
           "text": " and a follow-up journal paper.",
           "x": [
             649.098,
@@ -6720,7 +6823,7 @@
           "end": 801.7014
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "ICRA 2024 RGMC",
           "x": [
             28.0,
@@ -6741,7 +6844,7 @@
           "y": 472.0,
           "size": 12.0,
           "bold": true,
-          "link": 9,
+          "link": 10,
           "rect": [
             28.0,
             462.4023,
@@ -6751,7 +6854,7 @@
           "end": 127.72
         },
         {
-          "line": 15,
+          "line": 16,
           "text": " Picking in Clutter, 2nd",
           "x": [
             127.72,
@@ -6782,7 +6885,7 @@
           "y": 472.0,
           "size": 12.0,
           "bold": true,
-          "link": 8,
+          "link": 9,
           "rect": [
             127.72,
             462.4023,
@@ -6792,7 +6895,7 @@
           "end": 260.176
         },
         {
-          "line": 15,
+          "line": 16,
           "text": " (team) · ",
           "x": [
             260.176,
@@ -6819,7 +6922,7 @@
           "end": 313.384
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "IROS 2024 Workshop Best",
           "x": [
             313.384,
@@ -6849,7 +6952,7 @@
           "y": 472.0,
           "size": 12.0,
           "bold": true,
-          "link": 10,
+          "link": 11,
           "rect": [
             313.384,
             462.4023,
@@ -6859,7 +6962,7 @@
           "end": 464.692
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "Extended Abstract",
           "x": [
             28.0,
@@ -6883,7 +6986,7 @@
           "y": 490.5,
           "size": 12.0,
           "bold": true,
-          "link": 11,
+          "link": 12,
           "rect": [
             28.0,
             480.9023,
@@ -6893,7 +6996,7 @@
           "end": 133.096
         },
         {
-          "line": 16,
+          "line": 17,
           "text": " · ",
           "x": [
             133.096,
@@ -6913,7 +7016,7 @@
           "end": 144.688
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "IEEE RA-P 2026",
           "x": [
             144.688,
@@ -6934,7 +7037,7 @@
           "y": 490.5,
           "size": 12.0,
           "bold": true,
-          "link": 5,
+          "link": 6,
           "rect": [
             144.688,
             480.9023,
@@ -6944,7 +7047,7 @@
           "end": 232.744
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "Bin-Picking · Collision Awareness · Grasp Planning",
           "x": [
             542.0,
@@ -7011,7 +7114,7 @@
           "end": 751.0976
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "[3] Um, S., et al. \"",
           "x": [
             28.0,
@@ -7048,7 +7151,7 @@
           "end": 87.73
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "Overcoming Heavy Clutter: Utilizing the Hybrid Grasping Network and Gripper",
           "x": [
             87.73,
@@ -7130,7 +7233,7 @@
           "y": 539.0,
           "size": 7.5,
           "bold": false,
-          "link": 1,
+          "link": 2,
           "rect": [
             87.73,
             533.0015,
@@ -7140,7 +7243,7 @@
           "end": 356.4926
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "\" IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Workshop on",
           "x": [
             356.4926,
@@ -7246,7 +7349,7 @@
           "end": 670.9529
         },
         {
-          "line": 19,
+          "line": 20,
           "text": "Benchmarking via Competitions in Robotic Grasping and Manipulation (2024).",
           "x": [
             42.0,
@@ -7337,7 +7440,7 @@
           "end": 308.8875
         },
         {
-          "line": 20,
+          "line": 21,
           "text": "[4] Um, S., et al. \"",
           "x": [
             28.0,
@@ -7374,7 +7477,7 @@
           "end": 87.73
         },
         {
-          "line": 20,
+          "line": 21,
           "text": "Toward Reliable Bin-Picking: Collision-Aware Robotic Design and Control Strategy for Heavily Cluttered Environment",
           "x": [
             87.73,
@@ -7495,7 +7598,7 @@
           "y": 560.0,
           "size": 7.5,
           "bold": false,
-          "link": 2,
+          "link": 3,
           "rect": [
             87.73,
             554.0015,
@@ -7505,7 +7608,7 @@
           "end": 486.5576
         },
         {
-          "line": 20,
+          "line": 21,
           "text": "\" IEEE Robotics and Automation Practice (2026).",
           "x": [
             486.5576,
@@ -7569,7 +7672,7 @@
           "end": 650.2977
         },
         {
-          "line": 21,
+          "line": 22,
           "text": "Details",
           "x": [
             709.0,
@@ -7583,7 +7686,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 3,
+          "link": 4,
           "rect": [
             709.0,
             538.4417,
@@ -7593,7 +7696,7 @@
           "end": 737.4504
         },
         {
-          "line": 22,
+          "line": 23,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -7635,7 +7738,7 @@
           "end": 146.632
         },
         {
-          "line": 23,
+          "line": 24,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -7659,7 +7762,7 @@
           "end": 740.0899
         },
         {
-          "line": 24,
+          "line": 25,
           "text": "05 / 11",
           "x": [
             771.8898,
@@ -7684,6 +7787,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            709.0609130859375,
+            20.0,
+            104.828857421875,
+            27.0
+          ],
+          "href": "https://doi.org/10.1109/RAP.2026.3655333",
+          "label": "Read paper",
+          "direct": true
+        },
         {
           "rect": [
             28.0,
@@ -7958,7 +8072,7 @@
       "id": "teleoperation-control",
       "title": "Bilateral Teleoperation",
       "svg": "slides-en/page-06.svg",
-      "text": "04  /  COMPLIANT CONTROL / TELEOPERATION\nBilateral Teleoperation\nBilateral arm-and-hand teleoperation with leader-arm force feedback and compliant robot control.\nRemote contact feedback to the leader\nLeader gravity compensation, current/torque control,\nand force reflection; M0609 disturbance, gravity,\ntool, and friction compensation.\n1.\nMapped remote wrench to leader joint torque\nusing the Jacobian transpose.\n2.\nImplemented a momentum-based disturbance\nobserver and compensation.\n3.\nIntegrated arm-and-hand teleoperation for\ncontact-task demonstrations.\nDual-arm/hand teleoperation with force feedback · KRoC 2026 RED Show, 1st\n(related team project)\nTorque Control · Force Reflection · Disturbance Observer\nIntegrated dual-arm/hand teleoperation | KRoC RED Show: related team project\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n06 / 11\n",
+      "text": "04  /  COMPLIANT CONTROL / TELEOPERATION\nProject page\nBilateral Teleoperation\nBilateral arm-and-hand teleoperation with leader-arm force feedback and compliant robot control.\nRemote contact feedback to the leader\nLeader gravity compensation, current/torque control,\nand force reflection; M0609 disturbance, gravity,\ntool, and friction compensation.\n1.\nMapped remote wrench to leader joint torque\nusing the Jacobian transpose.\n2.\nImplemented a momentum-based disturbance\nobserver and compensation.\n3.\nIntegrated arm-and-hand teleoperation for\ncontact-task demonstrations.\nDual-arm/hand teleoperation with force feedback · KRoC 2026 RED Show, 1st\n(related team project)\nTorque Control · Force Reflection · Disturbance Observer\nIntegrated dual-arm/hand teleoperation | KRoC RED Show: related team project\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n06 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -8019,6 +8133,35 @@
         },
         {
           "line": 1,
+          "text": "Project page",
+          "x": [
+            716.5978,
+            723.6703,
+            728.2013,
+            735.3313,
+            738.5398,
+            744.8648,
+            750.4653,
+            754.8813,
+            758.9293,
+            766.1283,
+            772.3728,
+            779.5718
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            716.5978,
+            28.1772,
+            69.299,
+            11.5
+          ],
+          "end": 785.8968
+        },
+        {
+          "line": 2,
           "text": "Bilateral Teleoperation",
           "x": [
             28.0,
@@ -8058,7 +8201,7 @@
           "end": 335.8285
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "Bilateral arm-and-hand teleoperation with leader-arm force feedback and compliant robot control.",
           "x": [
             28.0,
@@ -8171,7 +8314,7 @@
           "end": 554.8745
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "Remote contact feedback to the leader",
           "x": [
             542.0,
@@ -8225,7 +8368,7 @@
           "end": 766.952
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "Leader gravity compensation, current/torque control,",
           "x": [
             542.0,
@@ -8294,7 +8437,7 @@
           "end": 812.2112
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "and force reflection; M0609 disturbance, gravity,",
           "x": [
             542.0,
@@ -8360,7 +8503,7 @@
           "end": 789.0049
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "tool, and friction compensation.",
           "x": [
             542.0,
@@ -8409,7 +8552,7 @@
           "end": 704.7025
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "1.",
           "x": [
             542.0,
@@ -8428,7 +8571,7 @@
           "end": 550.3358
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "Mapped remote wrench to leader joint torque",
           "x": [
             562.0,
@@ -8488,7 +8631,7 @@
           "end": 788.3478
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "using the Jacobian transpose.",
           "x": [
             562.0,
@@ -8534,7 +8677,7 @@
           "end": 706.0862
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "2.",
           "x": [
             542.0,
@@ -8553,7 +8696,7 @@
           "end": 550.3358
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "Implemented a momentum-based disturbance",
           "x": [
             562.0,
@@ -8610,7 +8753,7 @@
           "end": 789.0968
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "observer and compensation.",
           "x": [
             562.0,
@@ -8653,7 +8796,7 @@
           "end": 700.1157
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "3.",
           "x": [
             542.0,
@@ -8672,7 +8815,7 @@
           "end": 550.3358
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "Integrated arm-and-hand teleoperation for",
           "x": [
             562.0,
@@ -8730,7 +8873,7 @@
           "end": 771.7414
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "contact-task demonstrations.",
           "x": [
             562.0,
@@ -8775,7 +8918,7 @@
           "end": 702.8655
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "Dual-arm/hand teleoperation with force feedback · ",
           "x": [
             28.0,
@@ -8842,7 +8985,7 @@
           "end": 325.756
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "KRoC 2026 RED Show, 1st",
           "x": [
             325.756,
@@ -8872,7 +9015,7 @@
           "y": 472.0,
           "size": 12.0,
           "bold": true,
-          "link": 3,
+          "link": 4,
           "rect": [
             325.756,
             462.4023,
@@ -8882,7 +9025,7 @@
           "end": 475.7679
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "(related team project)",
           "x": [
             28.0,
@@ -8921,7 +9064,7 @@
           "end": 153.772
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "Torque Control · Force Reflection · Disturbance Observer",
           "x": [
             542.0,
@@ -8994,7 +9137,7 @@
           "end": 779.866
         },
         {
-          "line": 19,
+          "line": 20,
           "text": "Integrated dual-arm/hand teleoperation | KRoC RED Show: related team project",
           "x": [
             28.0,
@@ -9087,7 +9230,7 @@
           "end": 355.96
         },
         {
-          "line": 20,
+          "line": 21,
           "text": "Details",
           "x": [
             709.0,
@@ -9101,7 +9244,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 1,
+          "link": 2,
           "rect": [
             709.0,
             538.4417,
@@ -9111,7 +9254,7 @@
           "end": 737.4504
         },
         {
-          "line": 21,
+          "line": 22,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -9153,7 +9296,7 @@
           "end": 146.632
         },
         {
-          "line": 22,
+          "line": 23,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -9177,7 +9320,7 @@
           "end": 740.0899
         },
         {
-          "line": 23,
+          "line": 24,
           "text": "06 / 11",
           "x": [
             771.8898,
@@ -9202,6 +9345,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            702.5977783203125,
+            20.0,
+            111.2919921875,
+            27.0
+          ],
+          "href": "https://r-ush.github.io/bilateral_leader_arm/",
+          "label": "Project page",
+          "direct": true
+        },
         {
           "rect": [
             28.0,
@@ -9305,7 +9459,7 @@
       "id": "scooping-imitation",
       "title": "Grasping with IL",
       "svg": "slides-en/page-07.svg",
-      "text": "05  /  FORCE SENSING / IMITATION LEARNING\nGrasping with IL\nForce-based compliant control and Diffusion Policy for scooping and grasping.\nForce-based contact control and learning\nFingertip wrench transforms, wrist force fusion,\ncompliant control, demonstration collection, policy\ntraining, and deployment.\n1.\nTransformed fingertip forces and torques into the\nwrist frame.\n2.\nCombined fingertip signals with wrist F/T feedback\nfor compliant control.\n3.\nTrained Diffusion Policy from demonstrations and\ntested scooping with objects of different sizes.\nSurface-assisted scooping and lifting; motion comparison with and without\ncompliant control.\nForce / Torque · ROS TF · Diffusion Policy\nFingertip/wrist forces for compliant control | Policy rollouts and control comparison available online\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n07 / 11\n",
+      "text": "05  /  FORCE SENSING / IMITATION LEARNING\nProject page\nGrasping with IL\nForce-based compliant control and Diffusion Policy for scooping and grasping.\nForce-based contact control and learning\nFingertip wrench transforms, wrist force fusion,\ncompliant control, demonstration collection, policy\ntraining, and deployment.\n1.\nTransformed fingertip forces and torques into the\nwrist frame.\n2.\nCombined fingertip signals with wrist F/T feedback\nfor compliant control.\n3.\nTrained Diffusion Policy from demonstrations and\ntested scooping with objects of different sizes.\nSurface-assisted scooping and lifting; motion comparison with and without\ncompliant control.\nForce / Torque · ROS TF · Diffusion Policy\nFingertip/wrist forces for compliant control | Policy rollouts and control comparison available online\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n07 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -9367,6 +9521,35 @@
         },
         {
           "line": 1,
+          "text": "Project page",
+          "x": [
+            716.5978,
+            723.6703,
+            728.2013,
+            735.3313,
+            738.5398,
+            744.8648,
+            750.4653,
+            754.8813,
+            758.9293,
+            766.1283,
+            772.3728,
+            779.5718
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            716.5978,
+            28.1772,
+            69.299,
+            11.5
+          ],
+          "end": 785.8968
+        },
+        {
+          "line": 2,
           "text": "Grasping with IL",
           "x": [
             28.0,
@@ -9399,7 +9582,7 @@
           "end": 251.4685
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "Force-based compliant control and Diffusion Policy for scooping and grasping.",
           "x": [
             28.0,
@@ -9493,7 +9676,7 @@
           "end": 449.4691
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "Force-based contact control and learning",
           "x": [
             542.0,
@@ -9550,7 +9733,7 @@
           "end": 779.096
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "Fingertip wrench transforms, wrist force fusion,",
           "x": [
             542.0,
@@ -9615,7 +9798,7 @@
           "end": 781.8144
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "compliant control, demonstration collection, policy",
           "x": [
             542.0,
@@ -9683,7 +9866,7 @@
           "end": 801.1681
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "training, and deployment.",
           "x": [
             542.0,
@@ -9725,7 +9908,7 @@
           "end": 673.32
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "1.",
           "x": [
             542.0,
@@ -9744,7 +9927,7 @@
           "end": 550.3358
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "Transformed fingertip forces and torques into the",
           "x": [
             562.0,
@@ -9810,7 +9993,7 @@
           "end": 805.1361
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "wrist frame.",
           "x": [
             562.0,
@@ -9839,7 +10022,7 @@
           "end": 618.603
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "2.",
           "x": [
             542.0,
@@ -9858,7 +10041,7 @@
           "end": 550.3358
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "Combined fingertip signals with wrist F/T feedback",
           "x": [
             562.0,
@@ -9925,7 +10108,7 @@
           "end": 810.3042
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "for compliant control.",
           "x": [
             562.0,
@@ -9964,7 +10147,7 @@
           "end": 667.6519
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "3.",
           "x": [
             542.0,
@@ -9983,7 +10166,7 @@
           "end": 550.3358
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "Trained Diffusion Policy from demonstrations and",
           "x": [
             562.0,
@@ -10048,7 +10231,7 @@
           "end": 804.6974
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "tested scooping with objects of different sizes.",
           "x": [
             562.0,
@@ -10113,7 +10296,7 @@
           "end": 789.3323
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "Surface-assisted scooping and lifting; motion comparison with and without",
           "x": [
             28.0,
@@ -10203,7 +10386,7 @@
           "end": 462.2079
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "compliant control.",
           "x": [
             28.0,
@@ -10238,7 +10421,7 @@
           "end": 132.88
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "Force / Torque · ROS TF · Diffusion Policy",
           "x": [
             542.0,
@@ -10297,7 +10480,7 @@
           "end": 716.1376
         },
         {
-          "line": 19,
+          "line": 20,
           "text": "Fingertip/wrist forces for compliant control | Policy rollouts and control comparison available online",
           "x": [
             28.0,
@@ -10416,7 +10599,7 @@
           "end": 437.9319
         },
         {
-          "line": 20,
+          "line": 21,
           "text": "Details",
           "x": [
             709.0,
@@ -10430,7 +10613,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 1,
+          "link": 2,
           "rect": [
             709.0,
             538.4417,
@@ -10440,7 +10623,7 @@
           "end": 737.4504
         },
         {
-          "line": 21,
+          "line": 22,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -10482,7 +10665,7 @@
           "end": 146.632
         },
         {
-          "line": 22,
+          "line": 23,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -10506,7 +10689,7 @@
           "end": 740.0899
         },
         {
-          "line": 23,
+          "line": 24,
           "text": "07 / 11",
           "x": [
             771.8898,
@@ -10531,6 +10714,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            702.5977783203125,
+            20.0,
+            111.2919921875,
+            27.0
+          ],
+          "href": "https://r-ush.github.io/scooping_robotic_hand/",
+          "label": "Project page",
+          "direct": true
+        },
         {
           "rect": [
             28.0,
@@ -10605,7 +10799,7 @@
       "id": "human-corrections",
       "title": "Learning from Human Corrections",
       "svg": "slides-en/page-08.svg",
-      "text": "06  /  HUMAN CORRECTIONS / RESIDUAL LEARNING\nLearning from Human Corrections\nOnline residual learning from physical human corrections during insertion.\nLearning from physical corrections\nResidual model on a frozen base policy; online\nlearning and execution loop using physical\ncorrection data.\n1.\nAdded a residual head predicting Δpose to the\nbase policy output.\n2.\nUsed human-corrected robot poses as supervised\ntargets.\n3.\nImplemented asynchronous actor-learner updates\nand output limits; evaluated insertion.\nBase + residual box-insertion evaluation at the original target and a target shifted 3\ncm backward.\nResidual Policy · Online DAgger · PyTorch\nOriginal target and 3 cm backward shift | Outside base-training positions; residual zero-shot not established\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n08 / 11\n",
+      "text": "06  /  HUMAN CORRECTIONS / RESIDUAL LEARNING\nProject page\nLearning from Human Corrections\nOnline residual learning from physical human corrections during insertion.\nbase action\nresidual action\ninsertion resistance\nPhysical human correction · Cyan arrow: correction\nvector\nTarget shifted 3 cm backward · White arrow: base,\norange: residual\nLearning from physical corrections\nResidual model on a frozen base policy; online learning and execution loop using\nphysical correction data.\n1.\nAdded a residual head predicting Δpose to the base policy output.\n2.\nUsed human-corrected robot poses as supervised targets.\n3.\nImplemented asynchronous actor-learner updates and output limits; evaluated insertion.\nBase + residual box-insertion evaluation at the original target and a target shifted 3 cm backward.\nResidual Policy · Online DAgger · PyTorch\nOriginal target and 3 cm backward shift | Outside base-training positions; residual zero-shot not established\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n08 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -10670,6 +10864,35 @@
         },
         {
           "line": 1,
+          "text": "Project page",
+          "x": [
+            716.5978,
+            723.6703,
+            728.2013,
+            735.3313,
+            738.5398,
+            744.8648,
+            750.4653,
+            754.8813,
+            758.9293,
+            766.1283,
+            772.3728,
+            779.5718
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            716.5978,
+            28.1772,
+            69.299,
+            11.5
+          ],
+          "end": 785.8968
+        },
+        {
+          "line": 2,
           "text": "Learning from Human Corrections",
           "x": [
             28.0,
@@ -10717,7 +10940,7 @@
           "end": 494.4025
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "Online residual learning from physical human corrections during insertion.",
           "x": [
             28.0,
@@ -10808,576 +11031,798 @@
           "end": 424.6534
         },
         {
-          "line": 3,
-          "text": "Learning from physical corrections",
+          "line": 4,
+          "text": "base action",
           "x": [
-            542.0,
-            548.144,
-            554.744,
-            561.26,
-            565.988,
-            573.284,
-            576.572,
-            583.868,
-            591.38,
-            595.604,
-            600.08,
-            604.808,
-            612.248,
-            623.324,
-            627.548,
-            635.06,
-            642.344,
-            648.776,
-            654.32,
-            657.608,
-            663.452,
-            669.968,
-            673.256,
-            677.48,
-            683.324,
-            690.764,
-            695.492,
-            700.22,
-            706.82,
-            712.664,
-            717.272,
-            720.56,
-            728.0,
-            735.296
+            39.0,
+            45.0096,
+            50.2224,
+            54.6576,
+            59.9376,
+            63.3168,
+            68.5296,
+            73.2048,
+            76.8912,
+            79.5216,
+            85.4736
           ],
-          "y": 140.0,
-          "size": 12.0,
+          "y": 460.16,
+          "size": 9.6,
           "bold": true,
           "link": null,
           "rect": [
-            542.0,
-            130.4023,
-            198.84,
-            12.0
+            39.0,
+            452.4818,
+            52.3104,
+            9.6
           ],
-          "end": 740.84
-        },
-        {
-          "line": 4,
-          "text": "Residual model on a frozen base policy; online",
-          "x": [
-            542.0,
-            548.832,
-            554.824,
-            559.6736,
-            562.4288,
-            569.1712,
-            575.6448,
-            581.4688,
-            584.224,
-            588.1664,
-            598.0224,
-            604.7312,
-            611.4736,
-            617.4656,
-            620.2208,
-            624.1632,
-            630.872,
-            637.3456,
-            641.288,
-            647.112,
-            651.0544,
-            654.5936,
-            658.5584,
-            665.2672,
-            670.4416,
-            676.4336,
-            682.9072,
-            686.8496,
-            693.5808,
-            699.4048,
-            704.2544,
-            710.2464,
-            714.1888,
-            720.92,
-            727.6288,
-            730.384,
-            733.1392,
-            738.4368,
-            743.9584,
-            746.4113,
-            750.3536,
-            757.0624,
-            763.536,
-            766.2913,
-            769.0464,
-            775.52
-          ],
-          "y": 171.2,
-          "size": 11.2,
-          "bold": false,
-          "link": null,
-          "rect": [
-            542.0,
-            162.2422,
-            239.512,
-            11.2
-          ],
-          "end": 781.512
+          "end": 91.3104
         },
         {
           "line": 5,
-          "text": "learning and execution loop using physical",
+          "text": "residual action",
           "x": [
-            542.0,
-            544.7552,
-            550.7472,
-            556.5712,
-            560.536,
-            567.0096,
-            569.7648,
-            576.2384,
-            582.9808,
-            586.9232,
-            592.7472,
-            599.2208,
-            605.9632,
-            609.9056,
-            615.8976,
-            621.1056,
-            627.0976,
-            632.3952,
-            638.8688,
-            642.7328,
-            645.488,
-            652.1968,
-            658.6704,
-            662.6128,
-            665.368,
-            672.0768,
-            678.7856,
-            685.5168,
-            689.4592,
-            695.9328,
-            700.7824,
-            703.5376,
-            710.0112,
-            716.7536,
-            720.696,
-            727.4272,
-            733.912,
-            739.4336,
-            744.2832,
-            747.0384,
-            752.336,
-            758.16
+            116.3172,
+            120.0996,
+            125.3796,
+            129.8148,
+            132.4452,
+            138.4548,
+            144.2916,
+            149.5044,
+            152.1348,
+            155.514,
+            160.7268,
+            165.402,
+            169.0884,
+            171.7188,
+            177.6708
           ],
-          "y": 188.7,
-          "size": 11.2,
-          "bold": false,
+          "y": 460.16,
+          "size": 9.6,
+          "bold": true,
           "link": null,
           "rect": [
-            542.0,
-            179.7422,
-            218.9152,
-            11.2
+            116.3172,
+            452.4818,
+            67.1904,
+            9.6
           ],
-          "end": 760.9152
+          "end": 183.5076
         },
         {
           "line": 6,
-          "text": "correction data.",
+          "text": "insertion resistance",
           "x": [
-            542.0,
-            547.2976,
-            554.0064,
-            557.9712,
-            561.936,
-            567.928,
-            573.2256,
-            577.0896,
-            579.8448,
-            586.5536,
-            593.0272,
-            596.9696,
-            603.712,
-            609.536,
-            613.4,
-            619.224
+            208.5172,
+            211.1476,
+            216.9844,
+            221.4196,
+            226.6996,
+            230.482,
+            234.1684,
+            236.7988,
+            242.7508,
+            248.5876,
+            251.9668,
+            255.7492,
+            261.0292,
+            265.4644,
+            268.0948,
+            272.53,
+            276.2164,
+            281.4292,
+            287.266,
+            291.9412
           ],
-          "y": 206.2,
+          "y": 460.16,
+          "size": 9.6,
+          "bold": true,
+          "link": null,
+          "rect": [
+            208.5172,
+            452.4818,
+            88.704,
+            9.6
+          ],
+          "end": 297.2212
+        },
+        {
+          "line": 7,
+          "text": "Physical human correction · Cyan arrow: correction",
+          "x": [
+            366.0,
+            371.2532,
+            376.58,
+            381.1156,
+            385.0992,
+            387.3624,
+            391.714,
+            396.498,
+            398.7612,
+            401.9996,
+            407.3264,
+            412.644,
+            420.74,
+            425.524,
+            430.8416,
+            434.08,
+            438.4316,
+            443.9424,
+            447.1992,
+            450.456,
+            455.378,
+            459.7296,
+            462.9036,
+            465.1668,
+            470.6776,
+            475.9952,
+            479.2336,
+            481.2484,
+            484.4868,
+            490.3288,
+            494.8644,
+            499.6484,
+            504.966,
+            508.2044,
+            512.9884,
+            516.2452,
+            519.502,
+            525.0128,
+            531.7841,
+            533.7988,
+            537.0372,
+            541.3888,
+            546.8997,
+            550.1564,
+            553.4132,
+            558.3352,
+            562.6868,
+            565.8608,
+            568.124,
+            573.6348
+          ],
+          "y": 459.2,
+          "size": 9.2,
+          "bold": false,
+          "link": null,
+          "rect": [
+            366.0,
+            451.8418,
+            212.9525,
+            9.2
+          ],
+          "end": 578.9525
+        },
+        {
+          "line": 8,
+          "text": "vector",
+          "x": [
+            366.0,
+            370.4804,
+            375.4024,
+            379.754,
+            382.928,
+            388.4388
+          ],
+          "y": 472.2,
+          "size": 9.2,
+          "bold": false,
+          "link": null,
+          "rect": [
+            366.0,
+            464.8418,
+            25.6956,
+            9.2
+          ],
+          "end": 391.6956
+        },
+        {
+          "line": 9,
+          "text": "Target shifted 3 cm backward · White arrow: base,",
+          "x": [
+            597.0,
+            601.9128,
+            606.6968,
+            609.9536,
+            615.492,
+            620.414,
+            623.588,
+            626.8264,
+            630.81,
+            636.1368,
+            638.4,
+            641.3072,
+            644.4812,
+            649.4032,
+            654.9416,
+            658.18,
+            663.2492,
+            666.4876,
+            670.8392,
+            678.9352,
+            682.1736,
+            687.7028,
+            692.4868,
+            696.8384,
+            701.4936,
+            708.2648,
+            713.0488,
+            716.3056,
+            721.844,
+            725.0824,
+            727.0972,
+            730.3356,
+            739.1124,
+            744.4392,
+            746.7024,
+            749.8764,
+            754.7984,
+            758.0368,
+            762.8208,
+            766.0776,
+            769.3344,
+            774.8452,
+            781.6164,
+            783.6312,
+            786.8696,
+            792.3988,
+            797.1828,
+            801.1664,
+            806.0884
+          ],
+          "y": 459.2,
+          "size": 9.2,
+          "bold": false,
+          "link": null,
+          "rect": [
+            597.0,
+            451.8418,
+            211.1031,
+            9.2
+          ],
+          "end": 808.1031
+        },
+        {
+          "line": 10,
+          "text": "orange: residual",
+          "x": [
+            597.0,
+            602.5108,
+            605.7676,
+            610.5516,
+            615.8692,
+            621.4076,
+            626.3296,
+            628.3444,
+            631.5828,
+            634.8396,
+            639.7616,
+            643.7452,
+            646.0084,
+            651.5468,
+            656.8644,
+            661.6484
+          ],
+          "y": 472.2,
+          "size": 9.2,
+          "bold": false,
+          "link": null,
+          "rect": [
+            597.0,
+            464.8418,
+            66.9116,
+            9.2
+          ],
+          "end": 663.9116
+        },
+        {
+          "line": 11,
+          "text": "Learning from physical corrections",
+          "x": [
+            366.0,
+            372.4,
+            379.275,
+            386.0625,
+            390.9875,
+            398.5875,
+            402.0125,
+            409.6125,
+            417.4375,
+            421.8375,
+            426.5,
+            431.425,
+            439.175,
+            450.7125,
+            455.1125,
+            462.9375,
+            470.525,
+            477.225,
+            483.0,
+            486.425,
+            492.5125,
+            499.3,
+            502.725,
+            507.125,
+            513.2125,
+            520.9625,
+            525.8875,
+            530.8125,
+            537.6875,
+            543.775,
+            548.575,
+            552.0,
+            559.75,
+            567.35
+          ],
+          "y": 138.5,
+          "size": 12.5,
+          "bold": true,
+          "link": null,
+          "rect": [
+            366.0,
+            128.5024,
+            207.1251,
+            12.5
+          ],
+          "end": 573.1251
+        },
+        {
+          "line": 12,
+          "text": "Residual model on a frozen base policy; online learning and execution loop using",
+          "x": [
+            366.0,
+            372.832,
+            378.824,
+            383.6736,
+            386.4288,
+            393.1712,
+            399.6448,
+            405.4688,
+            408.224,
+            412.1664,
+            422.0224,
+            428.7312,
+            435.4736,
+            441.4656,
+            444.2208,
+            448.1632,
+            454.872,
+            461.3456,
+            465.288,
+            471.112,
+            475.0544,
+            478.5936,
+            482.5584,
+            489.2672,
+            494.4416,
+            500.4336,
+            506.9072,
+            510.8496,
+            517.5808,
+            523.4048,
+            528.2544,
+            534.2464,
+            538.1888,
+            544.92,
+            551.6288,
+            554.384,
+            557.1392,
+            562.4368,
+            567.9584,
+            570.4113,
+            574.3536,
+            581.0624,
+            587.536,
+            590.2913,
+            593.0464,
+            599.52,
+            605.5121,
+            609.4545,
+            612.2097,
+            618.2017,
+            624.0256,
+            627.9905,
+            634.4641,
+            637.2192,
+            643.6929,
+            650.4353,
+            654.3777,
+            660.2017,
+            666.6753,
+            673.4177,
+            677.3601,
+            683.3521,
+            688.5601,
+            694.5521,
+            699.8497,
+            706.3234,
+            710.1874,
+            712.9425,
+            719.6514,
+            726.1249,
+            730.0674,
+            732.8225,
+            739.5314,
+            746.2401,
+            752.9713,
+            756.9138,
+            763.3873,
+            768.2369,
+            770.9922,
+            777.4658
+          ],
+          "y": 163.2,
           "size": 11.2,
           "bold": false,
           "link": null,
           "rect": [
-            542.0,
-            197.2422,
-            79.6768,
+            366.0,
+            154.2422,
+            418.2081,
             11.2
           ],
-          "end": 621.6768
-        },
-        {
-          "line": 7,
-          "text": "1.",
-          "x": [
-            542.0,
-            547.742
-          ],
-          "y": 238.915,
-          "size": 9.9,
-          "bold": true,
-          "link": null,
-          "rect": [
-            542.0,
-            230.9969,
-            8.3358,
-            9.9
-          ],
-          "end": 550.3358
-        },
-        {
-          "line": 8,
-          "text": "Added a residual head predicting Δpose to the",
-          "x": [
-            562.0,
-            569.0406,
-            575.482,
-            581.9234,
-            587.6479,
-            594.0893,
-            597.8557,
-            603.4197,
-            607.1861,
-            610.9739,
-            616.6984,
-            621.3315,
-            623.9637,
-            630.4051,
-            636.5897,
-            642.1537,
-            644.7859,
-            648.5523,
-            654.7476,
-            660.4721,
-            666.0361,
-            672.4775,
-            676.2439,
-            682.6746,
-            686.4624,
-            692.1869,
-            698.6283,
-            701.2605,
-            706.3217,
-            710.0131,
-            712.6453,
-            718.83,
-            725.2714,
-            729.0377,
-            736.0784,
-            742.509,
-            748.9183,
-            753.5515,
-            759.2759,
-            763.0424,
-            766.7338,
-            773.1431,
-            776.9095,
-            780.6011,
-            786.7963
-          ],
-          "y": 241.2,
-          "size": 10.7,
-          "bold": false,
-          "link": null,
-          "rect": [
-            562.0,
-            232.6421,
-            230.5208,
-            10.7
-          ],
-          "end": 792.5208
-        },
-        {
-          "line": 9,
-          "text": "base policy output.",
-          "x": [
-            562.0,
-            568.4307,
-            573.9947,
-            578.6278,
-            584.3523,
-            588.1187,
-            594.5494,
-            600.9587,
-            603.5909,
-            606.2231,
-            611.2842,
-            616.5593,
-            620.3257,
-            626.735,
-            632.9196,
-            636.6111,
-            643.0418,
-            649.2264,
-            652.9179
-          ],
-          "y": 257.7,
-          "size": 10.7,
-          "bold": false,
-          "link": null,
-          "rect": [
-            562.0,
-            249.1421,
-            93.2612,
-            10.7
-          ],
-          "end": 655.2612
-        },
-        {
-          "line": 10,
-          "text": "2.",
-          "x": [
-            542.0,
-            547.742
-          ],
-          "y": 281.915,
-          "size": 9.9,
-          "bold": true,
-          "link": null,
-          "rect": [
-            542.0,
-            273.9969,
-            8.3358,
-            9.9
-          ],
-          "end": 550.3358
-        },
-        {
-          "line": 11,
-          "text": "Used human-corrected robot poses as supervised",
-          "x": [
-            562.0,
-            569.5221,
-            574.1552,
-            579.8797,
-            586.3211,
-            590.0875,
-            596.2828,
-            602.4674,
-            611.8834,
-            617.4474,
-            623.632,
-            628.019,
-            633.0801,
-            639.4894,
-            643.2772,
-            647.065,
-            652.7896,
-            657.8506,
-            661.5421,
-            667.2666,
-            673.708,
-            677.4744,
-            681.2622,
-            687.6715,
-            694.1022,
-            700.5115,
-            704.203,
-            707.9694,
-            714.4001,
-            720.8094,
-            725.4425,
-            731.167,
-            735.8001,
-            739.5665,
-            745.1305,
-            749.7636,
-            753.53,
-            758.1631,
-            764.3477,
-            770.7784,
-            776.5029,
-            780.2907,
-            785.5016,
-            788.1339,
-            792.767,
-            798.4915
-          ],
-          "y": 284.2,
-          "size": 10.7,
-          "bold": false,
-          "link": null,
-          "rect": [
-            562.0,
-            275.6421,
-            242.9329,
-            10.7
-          ],
-          "end": 804.9329
-        },
-        {
-          "line": 12,
-          "text": "targets.",
-          "x": [
-            562.0,
-            565.6915,
-            571.2555,
-            575.0433,
-            581.4847,
-            587.2092,
-            590.9007,
-            595.5338
-          ],
-          "y": 300.7,
-          "size": 10.7,
-          "bold": false,
-          "link": null,
-          "rect": [
-            562.0,
-            292.1421,
-            35.8771,
-            10.7
-          ],
-          "end": 597.8771
+          "end": 784.2081
         },
         {
           "line": 13,
-          "text": "3.",
+          "text": "physical correction data.",
           "x": [
-            542.0,
-            547.742
+            366.0,
+            372.7312,
+            379.216,
+            384.7376,
+            389.5872,
+            392.3424,
+            397.64,
+            403.464,
+            406.2192,
+            410.1616,
+            415.4592,
+            422.168,
+            426.1328,
+            430.0976,
+            436.0896,
+            441.3872,
+            445.2512,
+            448.0064,
+            454.7152,
+            461.1888,
+            465.1312,
+            471.8736,
+            477.6976,
+            481.5616,
+            487.3856
           ],
-          "y": 324.915,
+          "y": 180.2,
+          "size": 11.2,
+          "bold": false,
+          "link": null,
+          "rect": [
+            366.0,
+            171.2422,
+            123.8384,
+            11.2
+          ],
+          "end": 489.8384
+        },
+        {
+          "line": 14,
+          "text": "1.",
+          "x": [
+            366.0,
+            371.742
+          ],
+          "y": 204.415,
           "size": 9.9,
           "bold": true,
           "link": null,
           "rect": [
-            542.0,
-            316.9969,
+            366.0,
+            196.4969,
             8.3358,
             9.9
           ],
-          "end": 550.3358
-        },
-        {
-          "line": 14,
-          "text": "Implemented asynchronous actor-learner updates",
-          "x": [
-            562.0,
-            564.889,
-            574.305,
-            580.7357,
-            583.3679,
-            589.0924,
-            598.5084,
-            604.2329,
-            610.4175,
-            614.109,
-            619.8335,
-            626.2749,
-            630.0413,
-            635.6053,
-            640.2384,
-            645.5135,
-            651.6981,
-            656.7592,
-            662.9545,
-            666.7423,
-            673.1516,
-            679.3362,
-            685.7455,
-            691.9301,
-            696.5632,
-            700.3296,
-            705.8936,
-            710.9547,
-            714.6462,
-            721.0555,
-            724.8433,
-            729.2303,
-            731.8625,
-            737.587,
-            743.151,
-            746.9388,
-            753.1234,
-            758.8479,
-            762.6357,
-            766.4021,
-            772.5867,
-            779.0174,
-            785.4588,
-            791.0228,
-            794.7143,
-            800.4388
-          ],
-          "y": 327.2,
-          "size": 10.7,
-          "bold": false,
-          "link": null,
-          "rect": [
-            562.0,
-            318.6421,
-            243.0719,
-            10.7
-          ],
-          "end": 805.0719
+          "end": 374.3358
         },
         {
           "line": 15,
-          "text": "and output limits; evaluated insertion.",
+          "text": "Added a residual head predicting Δpose to the base policy output.",
           "x": [
-            562.0,
-            567.564,
-            573.7486,
-            580.19,
-            583.9564,
-            590.3657,
-            596.5503,
-            600.2418,
-            606.6725,
-            612.8571,
-            616.5486,
-            620.315,
-            622.9472,
-            625.5794,
-            634.9954,
-            637.6276,
-            641.3191,
-            645.9522,
-            648.2955,
-            652.0619,
-            657.7864,
-            662.9973,
-            668.5613,
-            671.1935,
-            677.3781,
-            682.9421,
-            686.6336,
-            692.3581,
-            698.7995,
-            702.5659,
-            705.1981,
-            711.3827,
-            716.0158,
-            721.7404,
-            725.5281,
-            729.2196,
-            731.8518,
-            738.2611,
-            744.4457
+            386.0,
+            392.909,
+            399.23,
+            405.551,
+            411.1685,
+            417.4895,
+            421.1855,
+            426.6455,
+            430.3415,
+            434.0585,
+            439.676,
+            444.2225,
+            446.8055,
+            453.1265,
+            459.1955,
+            464.6555,
+            467.2385,
+            470.9345,
+            477.014,
+            482.6315,
+            488.0915,
+            494.4125,
+            498.1085,
+            504.419,
+            508.136,
+            513.7535,
+            520.0745,
+            522.6575,
+            527.624,
+            531.2465,
+            533.8295,
+            539.8985,
+            546.2195,
+            549.9155,
+            556.8245,
+            563.135,
+            569.4245,
+            573.971,
+            579.5885,
+            583.2845,
+            586.907,
+            593.1965,
+            596.8925,
+            600.515,
+            606.5945,
+            612.212,
+            615.908,
+            622.2185,
+            627.6785,
+            632.225,
+            637.8425,
+            641.5385,
+            647.849,
+            654.1385,
+            656.7215,
+            659.3045,
+            664.271,
+            669.4475,
+            673.1436,
+            679.433,
+            685.502,
+            689.1245,
+            695.435,
+            701.504,
+            705.1265
           ],
-          "y": 343.7,
-          "size": 10.7,
+          "y": 206.5,
+          "size": 10.5,
           "bold": false,
           "link": null,
           "rect": [
-            562.0,
-            335.1421,
-            184.7891,
-            10.7
+            386.0,
+            198.102,
+            321.426,
+            10.5
           ],
-          "end": 746.7891
+          "end": 707.426
         },
         {
           "line": 16,
-          "text": "Base + residual box-insertion evaluation at the original target and a target shifted 3",
+          "text": "2.",
+          "x": [
+            366.0,
+            371.742
+          ],
+          "y": 225.915,
+          "size": 9.9,
+          "bold": true,
+          "link": null,
+          "rect": [
+            366.0,
+            217.9969,
+            8.3358,
+            9.9
+          ],
+          "end": 374.3358
+        },
+        {
+          "line": 17,
+          "text": "Used human-corrected robot poses as supervised targets.",
+          "x": [
+            386.0,
+            393.3815,
+            397.928,
+            403.5455,
+            409.8665,
+            413.5625,
+            419.642,
+            425.711,
+            434.951,
+            440.411,
+            446.48,
+            450.785,
+            455.7515,
+            462.041,
+            465.758,
+            469.475,
+            475.0925,
+            480.059,
+            483.6815,
+            489.299,
+            495.62,
+            499.316,
+            503.033,
+            509.3225,
+            515.633,
+            521.9225,
+            525.545,
+            529.241,
+            535.5515,
+            541.841,
+            546.3875,
+            552.005,
+            556.5515,
+            560.2475,
+            565.7075,
+            570.254,
+            573.95,
+            578.4965,
+            584.5655,
+            590.876,
+            596.4935,
+            600.2105,
+            605.324,
+            607.907,
+            612.4535,
+            618.071,
+            624.392,
+            628.088,
+            631.7104,
+            637.1705,
+            640.8875,
+            647.2085,
+            652.826,
+            656.4485,
+            660.995
+          ],
+          "y": 228.0,
+          "size": 10.5,
+          "bold": false,
+          "link": null,
+          "rect": [
+            386.0,
+            219.602,
+            277.2945,
+            10.5
+          ],
+          "end": 663.2945
+        },
+        {
+          "line": 18,
+          "text": "3.",
+          "x": [
+            366.0,
+            371.742
+          ],
+          "y": 247.415,
+          "size": 9.9,
+          "bold": true,
+          "link": null,
+          "rect": [
+            366.0,
+            239.4969,
+            8.3358,
+            9.9
+          ],
+          "end": 374.3358
+        },
+        {
+          "line": 19,
+          "text": "Implemented asynchronous actor-learner updates and output limits; evaluated insertion.",
+          "x": [
+            386.0,
+            388.835,
+            398.075,
+            404.3855,
+            406.9685,
+            412.586,
+            421.826,
+            427.4435,
+            433.5125,
+            437.135,
+            442.7525,
+            449.0735,
+            452.7695,
+            458.2295,
+            462.776,
+            467.9525,
+            474.0215,
+            478.988,
+            485.0675,
+            488.7845,
+            495.074,
+            501.143,
+            507.4325,
+            513.5015,
+            518.048,
+            521.744,
+            527.204,
+            532.1705,
+            535.793,
+            542.0825,
+            545.7995,
+            550.1045,
+            552.6875,
+            558.3051,
+            563.765,
+            567.4821,
+            573.551,
+            579.1685,
+            582.8855,
+            586.5815,
+            592.6505,
+            598.961,
+            605.282,
+            610.742,
+            614.3645,
+            619.9821,
+            624.5285,
+            628.2245,
+            633.6845,
+            639.7535,
+            646.0745,
+            649.7705,
+            656.0601,
+            662.129,
+            665.7515,
+            672.062,
+            678.131,
+            681.7535,
+            685.4495,
+            688.0325,
+            690.6155,
+            699.8555,
+            702.4385,
+            706.061,
+            710.6075,
+            712.907,
+            716.603,
+            722.2206,
+            727.334,
+            732.7941,
+            735.3771,
+            741.446,
+            746.906,
+            750.5286,
+            756.146,
+            762.467,
+            766.1631,
+            768.7461,
+            774.8151,
+            779.3616,
+            784.9791,
+            788.696,
+            792.3186,
+            794.9016,
+            801.191,
+            807.2601
+          ],
+          "y": 249.5,
+          "size": 10.5,
+          "bold": false,
+          "link": null,
+          "rect": [
+            386.0,
+            241.102,
+            423.5596,
+            10.5
+          ],
+          "end": 809.5596
+        },
+        {
+          "line": 20,
+          "text": "Base + residual box-insertion evaluation at the original target and a target shifted 3 cm backward.",
           "x": [
             28.0,
             35.644,
@@ -11464,109 +11909,93 @@
             489.3159,
             495.916,
             503.4279,
-            507.6519
+            507.6519,
+            514.6119,
+            518.8359,
+            524.6799,
+            535.7559,
+            539.9799,
+            547.4919,
+            554.0079,
+            559.8519,
+            566.5119,
+            576.0519,
+            582.5679,
+            587.2959,
+            594.8079
           ],
-          "y": 472.0,
+          "y": 499.0,
           "size": 12.0,
           "bold": true,
           "link": null,
           "rect": [
             28.0,
-            462.4023,
-            486.6119,
+            489.4023,
+            569.9519,
             12.0
           ],
-          "end": 514.6119
+          "end": 597.9519
         },
         {
-          "line": 17,
-          "text": "cm backward.",
-          "x": [
-            28.0,
-            33.844,
-            44.92,
-            49.144,
-            56.656,
-            63.172,
-            69.016,
-            75.676,
-            85.216,
-            91.732,
-            96.46,
-            103.972
-          ],
-          "y": 490.5,
-          "size": 12.0,
-          "bold": true,
-          "link": null,
-          "rect": [
-            28.0,
-            480.9023,
-            79.116,
-            12.0
-          ],
-          "end": 107.116
-        },
-        {
-          "line": 18,
+          "line": 21,
           "text": "Residual Policy · Online DAgger · PyTorch",
           "x": [
-            542.0,
-            547.612,
-            552.534,
-            556.5176,
-            558.7808,
-            564.3192,
-            569.6368,
-            574.4208,
-            576.684,
-            579.9224,
-            585.1756,
-            590.6864,
-            592.9496,
-            595.2128,
-            599.5644,
-            604.1,
-            607.3384,
-            609.3532,
-            612.5916,
-            619.7032,
-            625.0208,
-            627.284,
-            629.5472,
-            634.8648,
-            639.7868,
-            643.0252,
-            649.6216,
-            655.6752,
-            661.2136,
-            666.752,
-            671.674,
-            674.9308,
-            678.1692,
-            680.184,
-            683.4224,
-            688.6756,
-            693.2112,
-            698.124,
-            703.6348,
-            706.8916,
-            711.2432
+            28.0,
+            33.612,
+            38.534,
+            42.5176,
+            44.7808,
+            50.3192,
+            55.6368,
+            60.4208,
+            62.684,
+            65.9224,
+            71.1756,
+            76.6864,
+            78.9496,
+            81.2128,
+            85.5644,
+            90.1,
+            93.3384,
+            95.3532,
+            98.5916,
+            105.7032,
+            111.0208,
+            113.284,
+            115.5472,
+            120.8648,
+            125.7868,
+            129.0252,
+            135.6216,
+            141.6752,
+            147.2136,
+            152.752,
+            157.674,
+            160.9308,
+            164.1692,
+            166.184,
+            169.4224,
+            174.6756,
+            179.2112,
+            184.124,
+            189.6348,
+            192.8916,
+            197.2432
           ],
-          "y": 497.2,
+          "y": 517.2,
           "size": 9.2,
           "bold": false,
           "link": null,
           "rect": [
-            542.0,
-            489.8418,
+            28.0,
+            509.8418,
             174.57,
             9.2
           ],
-          "end": 716.57
+          "end": 202.57
         },
         {
-          "line": 19,
+          "line": 22,
           "text": "Original target and 3 cm backward shift | Outside base-training positions; residual zero-shot not established",
           "x": [
             28.0,
@@ -11692,7 +12121,7 @@
           "end": 473.2659
         },
         {
-          "line": 20,
+          "line": 23,
           "text": "Details",
           "x": [
             709.0,
@@ -11706,7 +12135,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 1,
+          "link": 4,
           "rect": [
             709.0,
             538.4417,
@@ -11716,7 +12145,7 @@
           "end": 737.4504
         },
         {
-          "line": 21,
+          "line": 24,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -11758,7 +12187,7 @@
           "end": 146.632
         },
         {
-          "line": 22,
+          "line": 25,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -11782,7 +12211,7 @@
           "end": 740.0899
         },
         {
-          "line": 23,
+          "line": 26,
           "text": "08 / 11",
           "x": [
             771.8898,
@@ -11809,10 +12238,41 @@
       "links": [
         {
           "rect": [
+            702.5977783203125,
+            20.0,
+            111.2919921875,
+            27.0
+          ],
+          "href": "https://r-ush.github.io/contact_residual_learning/",
+          "label": "Project page",
+          "direct": true
+        },
+        {
+          "rect": [
             28.0,
             125.99996948242188,
-            491.0,
+            318.0,
             318.0
+          ],
+          "href": "https://r-ush.github.io/portfolio/hardware-first/projects/human-corrections/",
+          "label": ""
+        },
+        {
+          "rect": [
+            366.0,
+            286.9999694824219,
+            217.0,
+            157.0
+          ],
+          "href": "https://r-ush.github.io/portfolio/hardware-first/projects/human-corrections/",
+          "label": ""
+        },
+        {
+          "rect": [
+            597.0,
+            286.9999694824219,
+            217.0,
+            157.0
           ],
           "href": "https://r-ush.github.io/portfolio/hardware-first/projects/human-corrections/",
           "label": ""
@@ -11841,14 +12301,25 @@
       "media": [
         {
           "rect": [
-            28,
-            126,
-            491,
-            318
+            366,
+            287,
+            217,
+            157
           ],
           "video": "https://r-ush.github.io/contact_residual_learning/static/videos/human_guidance_raw.mp4",
           "poster": "/assets/human-corrections.jpg",
           "caption": "Physical human corrections · Cyan arrow: correction vector"
+        },
+        {
+          "rect": [
+            597,
+            287,
+            217,
+            157
+          ],
+          "video": "https://r-ush.github.io/contact_residual_learning/static/videos/evaluation_back_raw.mp4",
+          "poster": "/assets/human-corrections-evaluation.jpg",
+          "caption": "Base + residual at a target shifted 3 cm backward · White arrow: base action, orange arrow: residual action · Outside base-training positions; residual zero-shot generalization not established"
         }
       ],
       "extras": [
@@ -11859,8 +12330,8 @@
         },
         {
           "video": "https://r-ush.github.io/contact_residual_learning/static/videos/evaluation_back_raw.mp4",
-          "poster": "",
-          "caption": "Base + residual at a target shifted 3 cm backward · Outside base-training positions; residual zero-shot generalization not established"
+          "poster": "/assets/human-corrections-evaluation.jpg",
+          "caption": "Base + residual at a target shifted 3 cm backward · White arrow: base action, orange arrow: residual action · Outside base-training positions; residual zero-shot generalization not established"
         }
       ],
       "evidence": [
@@ -11881,7 +12352,7 @@
       "id": "sim-to-real",
       "title": "Grasping with RL",
       "svg": "slides-en/page-09.svg",
-      "text": "07  /  SYSTEM ID / SIM-TO-REAL\nGrasping with RL\nRL training with identified arm and controller responses, followed by real-robot grasping and lifting.\nGrasp and lift with object-pose and target overlays\nCompliant contact response (lift incomplete)\nArm/controller response identification, impedance model integration, RL\ntraining, and real-robot deployment.\nObject grasping and tabletop lifting with a Doosan M0609 and\nAIDIN robotic hand.\n1.\nIdentified closed-loop responses including arm dynamics, payload, friction,\nand delay.\n2.\nIntegrated impedance responses for contact-impact mitigation into the\nIsaac Sim training environment.\n3.\nConnected policy observations and commands to the robot; checked\nfingertip observation ordering.\nLeft: grasp and lift | Right: contact response in a separate RL trial (lift incomplete)\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n09 / 11\n",
+      "text": "07  /  SYSTEM ID / SIM-TO-REAL\nProject page\nGrasping with RL\nRL training with identified arm and controller responses, followed by real-robot grasping and lifting.\nGrasp and lift with object-pose and target overlays\nCompliant contact response (lift incomplete)\nArm/controller response identification, impedance model integration, RL\ntraining, and real-robot deployment.\nObject grasping and tabletop lifting with a Doosan M0609 and\nAIDIN robotic hand.\n1.\nIdentified closed-loop responses including arm dynamics, payload, friction,\nand delay.\n2.\nIntegrated impedance responses for contact-impact mitigation into the\nIsaac Sim training environment.\n3.\nConnected policy observations and commands to the robot; checked\nfingertip observation ordering.\nLeft: grasp and lift | Right: contact response in a separate RL trial (lift incomplete)\nDetails\nSEUNGHWAN UM  /  ROBOTICS\n2026.11\n09 / 11\n",
       "text_runs": [
         {
           "line": 0,
@@ -11932,6 +12403,35 @@
         },
         {
           "line": 1,
+          "text": "Project page",
+          "x": [
+            716.5978,
+            723.6703,
+            728.2013,
+            735.3313,
+            738.5398,
+            744.8648,
+            750.4653,
+            754.8813,
+            758.9293,
+            766.1283,
+            772.3728,
+            779.5718
+          ],
+          "y": 37.375,
+          "size": 11.5,
+          "bold": true,
+          "link": 0,
+          "rect": [
+            716.5978,
+            28.1772,
+            69.299,
+            11.5
+          ],
+          "end": 785.8968
+        },
+        {
+          "line": 2,
           "text": "Grasping with RL",
           "x": [
             28.0,
@@ -11964,7 +12464,7 @@
           "end": 261.2725
         },
         {
-          "line": 2,
+          "line": 3,
           "text": "RL training with identified arm and controller responses, followed by real-robot grasping and lifting.",
           "x": [
             28.0,
@@ -12083,7 +12583,7 @@
           "end": 563.4506
         },
         {
-          "line": 3,
+          "line": 4,
           "text": "Grasp and lift with object-pose and target overlays",
           "x": [
             28.0,
@@ -12151,7 +12651,7 @@
           "end": 242.1576
         },
         {
-          "line": 4,
+          "line": 5,
           "text": "Compliant contact response (lift incomplete)",
           "x": [
             433.0,
@@ -12212,7 +12712,7 @@
           "end": 619.392
         },
         {
-          "line": 5,
+          "line": 6,
           "text": "Arm/controller response identification, impedance model integration, RL",
           "x": [
             28.0,
@@ -12300,7 +12800,7 @@
           "end": 394.078
         },
         {
-          "line": 6,
+          "line": 7,
           "text": "training, and real-robot deployment.",
           "x": [
             28.0,
@@ -12353,7 +12853,7 @@
           "end": 212.704
         },
         {
-          "line": 7,
+          "line": 8,
           "text": "Object grasping and tabletop lifting with a Doosan M0609 and",
           "x": [
             28.0,
@@ -12430,7 +12930,7 @@
           "end": 376.3236
         },
         {
-          "line": 8,
+          "line": 9,
           "text": "AIDIN robotic hand.",
           "x": [
             28.0,
@@ -12466,7 +12966,7 @@
           "end": 138.6645
         },
         {
-          "line": 9,
+          "line": 10,
           "text": "1.",
           "x": [
             433.0,
@@ -12485,7 +12985,7 @@
           "end": 441.3358
         },
         {
-          "line": 10,
+          "line": 11,
           "text": "Identified closed-loop responses including arm dynamics, payload, friction,",
           "x": [
             453.0,
@@ -12577,7 +13077,7 @@
           "end": 811.113
         },
         {
-          "line": 11,
+          "line": 12,
           "text": "and delay.",
           "x": [
             453.0,
@@ -12604,7 +13104,7 @@
           "end": 502.0035
         },
         {
-          "line": 12,
+          "line": 13,
           "text": "2.",
           "x": [
             433.0,
@@ -12623,7 +13123,7 @@
           "end": 441.3358
         },
         {
-          "line": 13,
+          "line": 14,
           "text": "Integrated impedance responses for contact-impact mitigation into the",
           "x": [
             453.0,
@@ -12709,7 +13209,7 @@
           "end": 794.5861
         },
         {
-          "line": 14,
+          "line": 15,
           "text": "Isaac Sim training environment.",
           "x": [
             453.0,
@@ -12757,7 +13257,7 @@
           "end": 603.612
         },
         {
-          "line": 15,
+          "line": 16,
           "text": "3.",
           "x": [
             433.0,
@@ -12776,7 +13276,7 @@
           "end": 441.3358
         },
         {
-          "line": 16,
+          "line": 17,
           "text": "Connected policy observations and commands to the robot; checked",
           "x": [
             453.0,
@@ -12857,7 +13357,7 @@
           "end": 784.5059
         },
         {
-          "line": 17,
+          "line": 18,
           "text": "fingertip observation ordering.",
           "x": [
             453.0,
@@ -12905,7 +13405,7 @@
           "end": 599.0865
         },
         {
-          "line": 18,
+          "line": 19,
           "text": "Left: grasp and lift | Right: contact response in a separate RL trial (lift incomplete)",
           "x": [
             28.0,
@@ -13009,7 +13509,7 @@
           "end": 362.9439
         },
         {
-          "line": 19,
+          "line": 20,
           "text": "Details",
           "x": [
             709.0,
@@ -13023,7 +13523,7 @@
           "y": 545.48,
           "size": 8.8,
           "bold": true,
-          "link": 2,
+          "link": 3,
           "rect": [
             709.0,
             538.4417,
@@ -13033,7 +13533,7 @@
           "end": 737.4504
         },
         {
-          "line": 20,
+          "line": 21,
           "text": "SEUNGHWAN UM  /  ROBOTICS",
           "x": [
             28.0,
@@ -13075,7 +13575,7 @@
           "end": 146.632
         },
         {
-          "line": 21,
+          "line": 22,
           "text": "2026.11",
           "x": [
             711.8898,
@@ -13099,7 +13599,7 @@
           "end": 740.0899
         },
         {
-          "line": 22,
+          "line": 23,
           "text": "09 / 11",
           "x": [
             771.8898,
@@ -13124,6 +13624,17 @@
         }
       ],
       "links": [
+        {
+          "rect": [
+            702.5977783203125,
+            20.0,
+            111.2919921875,
+            27.0
+          ],
+          "href": "https://r-ush.github.io/scooping_robotic_hand/rl/",
+          "label": "Project page",
+          "direct": true
+        },
         {
           "rect": [
             28.0,

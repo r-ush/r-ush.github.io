@@ -83,7 +83,8 @@
         link.href=`#page=${route.index+1}`;
         link.addEventListener('click',event => {event.preventDefault();if(route.index===current && page.extras.length) openGallery();else go(route.index);});
       } else {link.href=item.href;link.target='_blank';link.rel='noopener';}
-      const proof=(page.evidence||[]).find(e=>e.url===item.href);
+      if(item.direct)link.className+=' page-button';
+      const proof=item.direct?null:(page.evidence||[]).find(e=>e.url===item.href);
       if(proof){link.className+=' evidence-trigger';link.setAttribute('aria-label',proof.label+t(' 미리보기',' preview'));evidence.wire(link,proof.id);}
       slide.append(link);
       pageLinks.set(linkIndex,link);
@@ -94,7 +95,7 @@
     });
     if(page.text_runs?.length)slide.append(window.PortfolioText.create(page,width,height,(element,linkIndex)=>{
       const link=pageLinks.get(linkIndex);if(!link)return;
-      const proof=(page.evidence||[]).find(item=>item.url===page.links[linkIndex].href);
+      const proof=page.links[linkIndex].direct?null:(page.evidence||[]).find(item=>item.url===page.links[linkIndex].href);
       if(proof)evidence.wire(element,proof.id);
       else element.addEventListener('click',event=>{if(!window.PortfolioText.hasSelection()){event.preventDefault();link.click();}});
     }));

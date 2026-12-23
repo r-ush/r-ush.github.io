@@ -1,8 +1,8 @@
 # Directly shared portfolio
 
-Share: https://r-ush.github.io/portfolio/hardware-first/
+Share: https://r-ush.github.io/portfolio/ (RL / IL first)
 
-The alternate research order is https://r-ush.github.io/portfolio/.
+The alternate, hardware-first order is https://r-ush.github.io/portfolio/hardware-first/.
 KR / EN changes the current document without a separate English route.
 Both original CVs are downloadable from either order.
 
@@ -29,7 +29,8 @@ The authoring build generates `text_runs` automatically. To refresh only the tex
 metadata from the unchanged PDFs here, use `python scripts/portfolio_text.py --dist portfolio`.
 
 These pages are intentionally absent from the sitemap. Since 2026-12-02 the
-homepage header links to `hardware-first/` as "Portfolio". Every HTML route has `noindex,nofollow`. This is unlisted sharing, not authentication;
+homepage header has a "Portfolio" link; since 2026-12-23 it opens this RL / IL first
+order instead of `hardware-first/`. Every HTML route has `noindex,nofollow`. This is unlisted sharing, not authentication;
 anyone with the address can open the page and assets, and this repository is public.
 
 The authoring source is maintained in the existing local CV portfolio workspace.
